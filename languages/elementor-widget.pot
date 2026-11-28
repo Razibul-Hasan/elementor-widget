@@ -1,0 +1,2173 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: BWE Elementor Widgets\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Domain: elementor-widget\n"
+
+#: includes/class-design-section.php:174 widgets/hero-designs/widget.php:108 widgets/home-testimonials/widget.php:131
+msgid "Design"
+msgstr ""
+
+#: includes/class-design-section.php:187 widgets/hero-designs/widget.php:112 widgets/home-testimonials/widget.php:135
+msgid "Choose a design"
+msgstr ""
+
+#: includes/class-design-section.php:192
+msgid "Your heading and list stay when you switch design."
+msgstr ""
+
+#: includes/class-design-section.php:229
+msgid "Used by: %s."
+msgstr ""
+
+#: includes/class-design-section.php:76 includes/class-design-section.php:198 widgets/home-experts/widget.php:30
+msgid "Heading and intro"
+msgstr ""
+
+#: includes/class-home-section.php:336
+msgid "One price per line: Service | Time | Price | Unit"
+msgstr ""
+
+#: includes/class-home-section.php:340
+msgid "One item per line. Links are allowed."
+msgstr ""
+
+#: includes/class-plugin.php:198
+msgid "BWE Elementor Widgets needs Elementor to be installed and active."
+msgstr ""
+
+#: includes/class-plugin.php:212
+msgid "BWE Elementor Widgets has unbuilt widgets. Run \"npm run build\" in the plugin folder."
+msgstr ""
+
+#: includes/class-plugin.php:82
+msgid "BWE Cards (use in any column)"
+msgstr ""
+
+#: includes/class-plugin.php:83
+msgid "BWE Home Sections"
+msgstr ""
+
+#: includes/class-plugin.php:84
+msgid "BWE Page Sections"
+msgstr ""
+
+#: includes/class-plugin.php:85
+msgid "BWE Widgets"
+msgstr ""
+
+#: includes/class-widget-help.php:25
+msgid "Cards in a grid: services with icons, simple links, or features."
+msgstr ""
+
+#: includes/class-widget-help.php:26
+msgid "Large cards with a picture, checklist, price and button."
+msgstr ""
+
+#: includes/class-widget-help.php:27
+msgid "Customer videos and written reviews in four designs."
+msgstr ""
+
+#: includes/class-widget-help.php:28
+msgid "Price plans, a starting prices box and a cost explainer."
+msgstr ""
+
+#: includes/class-widget-help.php:29
+msgid "Numbered steps or a checklist. Add, remove and reorder them under \"Steps\"."
+msgstr ""
+
+#: includes/class-widget-help.php:30
+msgid "A grid of product cards. Make your own, or show WooCommerce products."
+msgstr ""
+
+#: includes/class-widget-help.php:31
+msgid "Text about your business beside a checklist card."
+msgstr ""
+
+#: includes/class-widget-help.php:32
+msgid "Questions and answers. Search engines receive them as FAQ data."
+msgstr ""
+
+#: includes/class-widget-help.php:33
+msgid "The closing invitation to contact you."
+msgstr ""
+
+#: includes/class-widget-help.php:34
+msgid "A heading with free text: paragraphs, lists and tables. Leave the text empty for a heading alone."
+msgstr ""
+
+#: includes/class-widget-help.php:35
+msgid "A long article in chapters. The contents list updates itself."
+msgstr ""
+
+#: includes/class-widget-help.php:36
+msgid "Text and a button beside a picture."
+msgstr ""
+
+#: includes/class-widget-help.php:37
+msgid "One wide picture, with a separate one for phones."
+msgstr ""
+
+#: includes/class-widget-help.php:38
+msgid "Tabs that switch between screenshots."
+msgstr ""
+
+#: includes/class-widget-help.php:39
+msgid "Boxes with price tables. Type one price per line."
+msgstr ""
+
+#: includes/class-widget-help.php:40
+msgid "A contact form with a heading. Paste a form shortcode."
+msgstr ""
+
+#: includes/class-widget-help.php:41
+msgid "Your projects with screenshots and links."
+msgstr ""
+
+#: includes/class-widget-help.php:42
+msgid "Introduce a person, with a contact card."
+msgstr ""
+
+#: includes/class-widget-help.php:43
+msgid "One product card for any column. Fill it yourself or from a shop product. To show several, place one in each column."
+msgstr ""
+
+#: includes/trait-animation-controls.php:102
+msgid "Movement distance (pixels)"
+msgstr ""
+
+#: includes/trait-animation-controls.php:106
+msgid "Motion feel"
+msgstr ""
+
+#: includes/trait-animation-controls.php:108
+msgid "Smooth"
+msgstr ""
+
+#: includes/trait-animation-controls.php:109
+msgid "Fast start, soft stop"
+msgstr ""
+
+#: includes/trait-animation-controls.php:110
+msgid "Small overshoot"
+msgstr ""
+
+#: includes/trait-animation-controls.php:111
+msgid "Springy"
+msgstr ""
+
+#: includes/trait-animation-controls.php:112
+msgid "Bounce"
+msgstr ""
+
+#: includes/trait-animation-controls.php:113
+msgid "Even speed"
+msgstr ""
+
+#: includes/trait-animation-controls.php:120
+msgid "Start when the section is"
+msgstr ""
+
+#: includes/trait-animation-controls.php:122
+msgid "Just entering the screen"
+msgstr ""
+
+#: includes/trait-animation-controls.php:123
+msgid "A little way in"
+msgstr ""
+
+#: includes/trait-animation-controls.php:124
+msgid "Near the middle of the screen"
+msgstr ""
+
+#: includes/trait-animation-controls.php:130
+msgid "Move with the scroll bar"
+msgstr ""
+
+#: includes/trait-animation-controls.php:133
+msgid "Play again when scrolled back"
+msgstr ""
+
+#: includes/trait-animation-controls.php:140
+msgid "Animate on phones too"
+msgstr ""
+
+#: includes/trait-animation-controls.php:142
+msgid "Animate the highlighted words"
+msgstr ""
+
+#: includes/trait-animation-controls.php:33 widgets/hero-designs/widget.php:322
+msgid "Animation (GSAP)"
+msgstr ""
+
+#: includes/trait-animation-controls.php:48
+msgid "Animation"
+msgstr ""
+
+#: includes/trait-animation-controls.php:52
+msgid "Website default"
+msgstr ""
+
+#: includes/trait-animation-controls.php:53
+msgid "Custom"
+msgstr ""
+
+#: includes/trait-animation-controls.php:54
+msgid "No animation"
+msgstr ""
+
+#: includes/trait-animation-controls.php:56
+msgid "The animation replays here each time you change a setting."
+msgstr ""
+
+#: includes/trait-animation-controls.php:61
+msgid "The whole section at once"
+msgstr ""
+
+#: includes/trait-animation-controls.php:62
+msgid "Heading, text and cards in turn"
+msgstr ""
+
+#: includes/trait-animation-controls.php:65
+msgid "Only the cards, one by one"
+msgstr ""
+
+#: includes/trait-animation-controls.php:68
+msgid "What moves"
+msgstr ""
+
+#: includes/trait-animation-controls.php:71
+msgid "Effect"
+msgstr ""
+
+#: includes/trait-animation-controls.php:73
+msgid "Fade up"
+msgstr ""
+
+#: includes/trait-animation-controls.php:74
+msgid "Fade down"
+msgstr ""
+
+#: includes/trait-animation-controls.php:75 widgets/hero-designs/widget.php:344
+msgid "Fade in"
+msgstr ""
+
+#: includes/trait-animation-controls.php:76
+msgid "Slide in from the left"
+msgstr ""
+
+#: includes/trait-animation-controls.php:77
+msgid "Slide in from the right"
+msgstr ""
+
+#: includes/trait-animation-controls.php:78
+msgid "Zoom in"
+msgstr ""
+
+#: includes/trait-animation-controls.php:79
+msgid "Zoom out"
+msgstr ""
+
+#: includes/trait-animation-controls.php:80 widgets/hero-designs/widget.php:345
+msgid "Blur to sharp"
+msgstr ""
+
+#: includes/trait-animation-controls.php:81
+msgid "Flip up"
+msgstr ""
+
+#: includes/trait-animation-controls.php:82
+msgid "Wipe reveal"
+msgstr ""
+
+#: includes/trait-animation-controls.php:88
+msgid "Speed: seconds each one takes"
+msgstr ""
+
+#: includes/trait-animation-controls.php:89 widgets/hero-designs/widget.php:355
+msgid "Wait before starting (seconds)"
+msgstr ""
+
+#: includes/trait-animation-controls.php:92
+msgid "Gap between items (seconds)"
+msgstr ""
+
+#: includes/trait-product-source.php:113
+msgid "Word before the price"
+msgstr ""
+
+#: includes/trait-product-source.php:115 includes/trait-product-source.php:264 widgets/hero-designs/widget.php:258
+msgid "Price"
+msgstr ""
+
+#: includes/trait-product-source.php:125 widgets/hero-designs/widget.php:195 widgets/hero-designs/widget.php:261
+msgid "Button text"
+msgstr ""
+
+#: includes/trait-product-source.php:127 includes/trait-product-source.php:266
+msgid "View product →"
+msgstr ""
+
+#: includes/trait-product-source.php:29
+msgid "WooCommerce products"
+msgstr ""
+
+#: includes/trait-product-source.php:33
+msgid "My own content"
+msgstr ""
+
+#: includes/trait-product-source.php:34
+msgid "A shop product"
+msgstr ""
+
+#: includes/trait-product-source.php:37
+msgid "My own cards"
+msgstr ""
+
+#: includes/trait-product-source.php:38
+msgid "Newest shop products"
+msgstr ""
+
+#: includes/trait-product-source.php:39
+msgid "Products from a category"
+msgstr ""
+
+#: includes/trait-product-source.php:40
+msgid "Products I pick"
+msgstr ""
+
+#: includes/trait-product-source.php:46
+msgid "Fill this card from"
+msgstr ""
+
+#: includes/trait-product-source.php:46
+msgid "Fill the cards from"
+msgstr ""
+
+#: includes/trait-product-source.php:51
+msgid "Shop products update here automatically when you edit them."
+msgstr ""
+
+#: includes/trait-product-source.php:57
+msgid "Product"
+msgstr ""
+
+#: includes/trait-product-source.php:57 widgets/home-products/widget.php:90
+msgid "Products"
+msgstr ""
+
+#: includes/trait-product-source.php:70
+msgid "Category"
+msgstr ""
+
+#: includes/trait-product-source.php:80
+msgid "How many products"
+msgstr ""
+
+#: includes/trait-product-source.php:94
+msgid "Show the category"
+msgstr ""
+
+#: includes/trait-product-source.php:95
+msgid "Show the short description"
+msgstr ""
+
+#: includes/trait-product-source.php:96
+msgid "Show the price"
+msgstr ""
+
+#: includes/trait-seo.php:41 widgets/home-services/widget.php:102
+msgid "SEO"
+msgstr ""
+
+#: includes/trait-seo.php:45
+msgid "Main heading level"
+msgstr ""
+
+#: includes/trait-seo.php:49 includes/trait-style-controls.php:315 includes/trait-style-controls.php:364
+msgid "Default"
+msgstr ""
+
+#: includes/trait-seo.php:53 widgets/hero-designs/widget.php:170 widgets/home-cta/widget.php:42
+msgid "Plain text (no heading)"
+msgstr ""
+
+#: includes/trait-seo.php:56 widgets/hero-designs/widget.php:172 widgets/home-cta/widget.php:44
+msgid "Use one H1 per page."
+msgstr ""
+
+#: includes/trait-style-controls.php:124
+msgid "Text alignment"
+msgstr ""
+
+#: includes/trait-style-controls.php:128
+msgid "Left"
+msgstr ""
+
+#: includes/trait-style-controls.php:132
+msgid "Center"
+msgstr ""
+
+#: includes/trait-style-controls.php:136
+msgid "Right"
+msgstr ""
+
+#: includes/trait-style-controls.php:152
+msgid "Font"
+msgstr ""
+
+#: includes/trait-style-controls.php:208 includes/trait-style-controls.php:259 includes/trait-style-controls.php:297
+msgid "Background color"
+msgstr ""
+
+#: includes/trait-style-controls.php:212
+msgid "Background image"
+msgstr ""
+
+#: includes/trait-style-controls.php:217 includes/trait-style-controls.php:247 includes/trait-style-controls.php:279
+msgid "Inner space (padding)"
+msgstr ""
+
+#: includes/trait-style-controls.php:218
+msgid "Outer space (margin)"
+msgstr ""
+
+#: includes/trait-style-controls.php:219
+msgid "Minimum height"
+msgstr ""
+
+#: includes/trait-style-controls.php:222
+msgid "Content width"
+msgstr ""
+
+#: includes/trait-style-controls.php:225
+msgid "Border line color"
+msgstr ""
+
+#: includes/trait-style-controls.php:233 includes/trait-style-controls.php:296 includes/trait-style-controls.php:356
+msgid "Text color"
+msgstr ""
+
+#: includes/trait-style-controls.php:235
+msgid "Color on mouse over"
+msgstr ""
+
+#: includes/trait-style-controls.php:239 includes/trait-style-controls.php:346
+msgid "Maximum width"
+msgstr ""
+
+#: includes/trait-style-controls.php:240
+msgid "Space below"
+msgstr ""
+
+#: includes/trait-style-controls.php:248 includes/trait-style-controls.php:280 includes/trait-style-controls.php:347
+msgid "Rounded corners"
+msgstr ""
+
+#: includes/trait-style-controls.php:253 includes/trait-style-controls.php:287
+msgid "Normal"
+msgstr ""
+
+#: includes/trait-style-controls.php:254 includes/trait-style-controls.php:288
+msgid "Mouse over"
+msgstr ""
+
+#: includes/trait-style-controls.php:263 includes/trait-style-controls.php:301
+msgid "Border color"
+msgstr ""
+
+#: includes/trait-style-controls.php:265
+msgid "Move up on mouse over"
+msgstr ""
+
+#: includes/trait-style-controls.php:281
+msgid "Button height"
+msgstr ""
+
+#: includes/trait-style-controls.php:282
+msgid "Button width"
+msgstr ""
+
+#: includes/trait-style-controls.php:323
+msgid "Columns"
+msgstr ""
+
+#: includes/trait-style-controls.php:327
+msgid "Set it for each screen size with the device icon. A swipe slider ignores columns."
+msgstr ""
+
+#: includes/trait-style-controls.php:337
+msgid "Space between columns"
+msgstr ""
+
+#: includes/trait-style-controls.php:338
+msgid "Space between rows"
+msgstr ""
+
+#: includes/trait-style-controls.php:345
+msgid "Height"
+msgstr ""
+
+#: includes/trait-style-controls.php:360
+msgid "Marker style"
+msgstr ""
+
+#: includes/trait-style-controls.php:365
+msgid "Highlighter"
+msgstr ""
+
+#: includes/trait-style-controls.php:366
+msgid "Underline"
+msgstr ""
+
+#: includes/trait-style-controls.php:367
+msgid "None"
+msgstr ""
+
+#: includes/trait-style-controls.php:380
+msgid "Marker color"
+msgstr ""
+
+#: includes/trait-style-controls.php:395
+msgid "Underline color"
+msgstr ""
+
+#: includes/trait-style-controls.php:396
+msgid "Underline thickness"
+msgstr ""
+
+#: includes/trait-style-controls.php:404 widgets/info-card/widget.php:98
+msgid "Color"
+msgstr ""
+
+#: includes/trait-style-controls.php:406
+msgid "Size"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:117
+msgid "1. Glow: home page style, animated"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:118
+msgid "2. Guide: left text, dark grid"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:119
+msgid "3. Centered, dark grid"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:120
+msgid "4. Text and picture"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:121
+msgid "5. Light with offer box"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:123
+msgid "Your text stays when you switch design. Use this widget once, at the top of a page."
+msgstr ""
+
+#: widgets/hero-designs/widget.php:126
+msgid "Background grid lines"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:129
+msgid "Menu floats over a dark design"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:134
+msgid "Works when this is the first widget on the page. Seen on the live page after saving."
+msgstr ""
+
+#: widgets/hero-designs/widget.php:142 widgets/home-about/widget.php:30 widgets/home-cta/widget.php:30
+msgid "Heading and text"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:144
+msgid "Show the \"Home / Page\" path"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:145
+msgid "Word for Home"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:145
+msgid "Home"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:148
+msgid "Name of this page in the path"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:156
+msgid "Empty = the page title"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:159 widgets/page-hero/widget.php:37 widgets/page-hero/widget.php:92
+msgid "Small line above the heading"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:159
+msgid "Step by step guide"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:160 widgets/hero-designs/widget.php:569 widgets/home-about/widget.php:32
+msgid "Heading"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:160
+msgid "How to buy the right hosting for your website"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:160 widgets/home-cta/widget.php:34 widgets/home-experts/widget.php:33
+msgid "Put *stars* around words to highlight them."
+msgstr ""
+
+#: widgets/hero-designs/widget.php:163 widgets/home-cta/widget.php:36 widgets/home-experts/widget.php:35
+msgid "Heading level (for SEO)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:175 widgets/hero-designs/widget.php:572 widgets/page-hero/widget.php:39
+msgid "Text under the heading"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:175
+msgid "Which plan to choose, how to pay and how to set up your website, explained in simple steps."
+msgstr ""
+
+#: widgets/hero-designs/widget.php:181 widgets/hero-designs/widget.php:615 widgets/home-cta/widget.php:48
+msgid "Buttons"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:186
+msgid "The Glow design shows the first two buttons: the first filled, the second plain."
+msgstr ""
+
+#: widgets/hero-designs/widget.php:203 widgets/hero-designs/widget.php:288 widgets/home-pricing/widget.php:105
+msgid "Link"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:206
+msgid "Open the gear icon for \"new window\" and \"nofollow\". Use nofollow for paid or partner links."
+msgstr ""
+
+#: widgets/hero-designs/widget.php:212
+msgid "Look"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:216 widgets/home-pricing/widget.php:92
+msgid "Filled"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:217 widgets/home-pricing/widget.php:93
+msgid "Outline"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:233
+msgid "Get started"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:239
+msgid "Ask a question"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:251 widgets/hero-designs/widget.php:252 widgets/home-experts/widget.php:57
+msgid "Picture"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:253 widgets/home-experts/widget.php:58 widgets/home-products/widget.php:100
+msgid "Picture description (for SEO)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:253
+msgid "Empty = description from the media library"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:256
+msgid "Offer box"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:257
+msgid "Offer name"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:257
+msgid "Starter setup"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:258
+msgid "Ask for a quote"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:259
+msgid "Line under the price"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:259
+msgid "You get the price in writing before work starts."
+msgstr ""
+
+#: widgets/hero-designs/widget.php:260
+msgid "What is included (one per line)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:261
+msgid "Choose this offer"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:262 widgets/home-about/widget.php:41 widgets/home-experts/widget.php:67
+msgid "Button link"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:267
+msgid "Trust line under the buttons"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:268
+msgid "Bold start, such as a rating"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:268
+msgid "Only show ratings and numbers you can back up."
+msgstr ""
+
+#: widgets/hero-designs/widget.php:269
+msgid "Short facts (one per line)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:274
+msgid "Jump links and scroll hint"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:280 widgets/hero-designs/widget.php:616 widgets/home-pricing/widget.php:103
+msgid "Label"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:296 widgets/hero-designs/widget.php:616 widgets/page-hero/widget.php:74
+msgid "Numbered jump links"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:311 widgets/page-hero/widget.php:55
+msgid "Show the scroll-down hint"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:312 widgets/page-hero/widget.php:56
+msgid "Hint text"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:312
+msgid "Scroll"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:313 widgets/page-hero/widget.php:57
+msgid "Where it scrolls to"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:331 widgets/hero-designs/widget.php:335
+msgid "Entrance animation"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:338
+msgid "How the heading words appear"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:343
+msgid "Rise up"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:346
+msgid "No word animation"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:354
+msgid "Speed (1 = normal, 2 = twice as fast)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:356
+msgid "Gap between words (seconds)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:364
+msgid "Draw the underline"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:365
+msgid "Animate the text"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:366
+msgid "Animate the buttons"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:367
+msgid "Animate the scroll hint"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:368
+msgid "Background light follows the mouse"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:369
+msgid "Text drifts away on scroll"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:41
+msgid "BWE Hero"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:566
+msgid "Background and spacing"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:567
+msgid "Page path"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:568
+msgid "Small line above"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:570 widgets/home-cta/widget.php:74 widgets/home-experts/widget.php:82
+msgid "Highlighted words"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:571
+msgid "Underlined words (Glow design)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:573
+msgid "Filled button"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:574
+msgid "Outline button"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:575
+msgid "Space between buttons"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:576
+msgid "Trust line"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:577
+msgid "Jump links"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:578
+msgid "Scroll hint (Glow design)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:579
+msgid "Picture (picture design)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:580
+msgid "Offer box (offer design)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:581
+msgid "Offer price (offer design)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:582
+msgid "Offer button (offer design)"
+msgstr ""
+
+#: widgets/hero-designs/widget.php:655
+msgid "Breadcrumb"
+msgstr ""
+
+#: widgets/home-about/widget.php:21
+msgid "BWE About (text + checklist card)"
+msgstr ""
+
+#: widgets/home-about/widget.php:31 widgets/home-cta/widget.php:32 widgets/home-experts/widget.php:31
+msgid "Small label above the heading"
+msgstr ""
+
+#: widgets/home-about/widget.php:33 widgets/home-about/widget.php:55 widgets/home-experts/widget.php:45
+msgid "Intro text"
+msgstr ""
+
+#: widgets/home-about/widget.php:34
+msgid "More text: paragraph 1"
+msgstr ""
+
+#: widgets/home-about/widget.php:35
+msgid "More text: paragraph 2"
+msgstr ""
+
+#: widgets/home-about/widget.php:37
+msgid "Checklist card"
+msgstr ""
+
+#: widgets/home-about/widget.php:38 widgets/home-about/widget.php:60 widgets/section-founder/widget.php:53
+msgid "Card heading"
+msgstr ""
+
+#: widgets/home-about/widget.php:39 widgets/home-experts/widget.php:64
+msgid "Checklist"
+msgstr ""
+
+#: widgets/home-about/widget.php:52 widgets/home-cta/widget.php:70 widgets/home-experts/widget.php:79
+msgid "Section background and spacing"
+msgstr ""
+
+#: widgets/home-about/widget.php:53 widgets/home-cta/widget.php:72 widgets/home-experts/widget.php:60
+msgid "Small label"
+msgstr ""
+
+#: widgets/home-about/widget.php:56
+msgid "More text"
+msgstr ""
+
+#: widgets/home-about/widget.php:57
+msgid "Links in the text"
+msgstr ""
+
+#: widgets/home-about/widget.php:58 widgets/home-faq/widget.php:90 widgets/section-founder/widget.php:72
+msgid "Columns and gap"
+msgstr ""
+
+#: widgets/home-about/widget.php:59
+msgid "Checklist card box"
+msgstr ""
+
+#: widgets/home-about/widget.php:61 widgets/home-experts/widget.php:90
+msgid "Checklist items"
+msgstr ""
+
+#: widgets/home-about/widget.php:62 widgets/home-faq/widget.php:91 widgets/home-process/widget.php:102
+msgid "Button"
+msgstr ""
+
+#: widgets/home-cta/widget.php:21
+msgid "BWE Call to Action"
+msgstr ""
+
+#: widgets/home-cta/widget.php:31 widgets/home-faq/widget.php:32 widgets/home-pricing/widget.php:31
+msgid "Show the small label"
+msgstr ""
+
+#: widgets/home-cta/widget.php:46 widgets/home-cta/widget.php:75 widgets/home-pricing/widget.php:113
+msgid "Text"
+msgstr ""
+
+#: widgets/home-cta/widget.php:49 widgets/page-hero/widget.php:45
+msgid "Button 1 text"
+msgstr ""
+
+#: widgets/home-cta/widget.php:50 widgets/page-hero/widget.php:46
+msgid "Button 1 link"
+msgstr ""
+
+#: widgets/home-cta/widget.php:51 widgets/page-hero/widget.php:47
+msgid "Show button 2"
+msgstr ""
+
+#: widgets/home-cta/widget.php:52 widgets/page-hero/widget.php:48
+msgid "Button 2 text"
+msgstr ""
+
+#: widgets/home-cta/widget.php:53 widgets/page-hero/widget.php:49
+msgid "Button 2 link"
+msgstr ""
+
+#: widgets/home-cta/widget.php:55
+msgid "Chat line and note"
+msgstr ""
+
+#: widgets/home-cta/widget.php:56
+msgid "Show the chat line"
+msgstr ""
+
+#: widgets/home-cta/widget.php:57
+msgid "Chat line"
+msgstr ""
+
+#: widgets/home-cta/widget.php:58
+msgid "Show the small note"
+msgstr ""
+
+#: widgets/home-cta/widget.php:59 widgets/home-cta/widget.php:81
+msgid "Small note"
+msgstr ""
+
+#: widgets/home-cta/widget.php:71
+msgid "Dark panel"
+msgstr ""
+
+#: widgets/home-cta/widget.php:76
+msgid "Button 1"
+msgstr ""
+
+#: widgets/home-cta/widget.php:77
+msgid "Button 2"
+msgstr ""
+
+#: widgets/home-cta/widget.php:78
+msgid "Chat line box"
+msgstr ""
+
+#: widgets/home-cta/widget.php:79
+msgid "Chat line text"
+msgstr ""
+
+#: widgets/home-cta/widget.php:80
+msgid "Chat button"
+msgstr ""
+
+#: widgets/home-experts/widget.php:21
+msgid "BWE Image Cards (2–3 columns)"
+msgstr ""
+
+#: widgets/home-experts/widget.php:53 widgets/home-services/widget.php:96
+msgid "Cards"
+msgstr ""
+
+#: widgets/home-experts/widget.php:59
+msgid "Corner badge (optional)"
+msgstr ""
+
+#: widgets/home-experts/widget.php:61 widgets/home-experts/widget.php:88 widgets/home-services/widget.php:98
+msgid "Card title"
+msgstr ""
+
+#: widgets/home-experts/widget.php:62 widgets/page-section/widget.php:119 widgets/section-price-list/widget.php:66
+msgid "Title link"
+msgstr ""
+
+#: widgets/home-experts/widget.php:63 widgets/home-experts/widget.php:89 widgets/home-services/widget.php:99
+msgid "Card text"
+msgstr ""
+
+#: widgets/home-experts/widget.php:65 widgets/home-experts/widget.php:91 widgets/page-section/widget.php:121
+msgid "Price line"
+msgstr ""
+
+#: widgets/home-experts/widget.php:84 widgets/home-products/widget.php:131 widgets/home-services/widget.php:115
+msgid "Card layout (columns and gaps)"
+msgstr ""
+
+#: widgets/home-experts/widget.php:85 widgets/home-products/widget.php:132 widgets/home-services/widget.php:116
+msgid "Card box"
+msgstr ""
+
+#: widgets/home-experts/widget.php:87
+msgid "Small label on card"
+msgstr ""
+
+#: widgets/home-experts/widget.php:92 widgets/home-products/widget.php:138
+msgid "Card button"
+msgstr ""
+
+#: widgets/home-faq/widget.php:106
+msgid "Search engines"
+msgstr ""
+
+#: widgets/home-faq/widget.php:110
+msgid "Send these questions as FAQ data"
+msgstr ""
+
+#: widgets/home-faq/widget.php:113
+msgid "Skipped when the page already has FAQ data. Turn it off for repeated questions."
+msgstr ""
+
+#: widgets/home-faq/widget.php:22
+msgid "BWE FAQ (questions and answers)"
+msgstr ""
+
+#: widgets/home-faq/widget.php:47 widgets/home-pricing/widget.php:46 widgets/home-products/widget.php:47
+msgid "Show the intro text"
+msgstr ""
+
+#: widgets/home-faq/widget.php:49 widgets/home-pricing/widget.php:48 widgets/home-products/widget.php:49
+msgid "Intro beside the heading"
+msgstr ""
+
+#: widgets/home-faq/widget.php:50
+msgid "Show the button"
+msgstr ""
+
+#: widgets/home-faq/widget.php:54 widgets/home-faq/widget.php:98
+msgid "\"Show more\" button"
+msgstr ""
+
+#: widgets/home-faq/widget.php:55
+msgid "Text to show more"
+msgstr ""
+
+#: widgets/home-faq/widget.php:56
+msgid "{n} is the number of hidden questions. Empty = default."
+msgstr ""
+
+#: widgets/home-faq/widget.php:58
+msgid "Text to show fewer"
+msgstr ""
+
+#: widgets/home-faq/widget.php:66
+msgid "Questions"
+msgstr ""
+
+#: widgets/home-faq/widget.php:70 widgets/home-faq/widget.php:93 widgets/section-portfolio/widget.php:64
+msgid "Number"
+msgstr ""
+
+#: widgets/home-faq/widget.php:71 widgets/home-faq/widget.php:94
+msgid "Question"
+msgstr ""
+
+#: widgets/home-faq/widget.php:72 widgets/home-faq/widget.php:96
+msgid "Answer"
+msgstr ""
+
+#: widgets/home-faq/widget.php:73
+msgid "Hide until \"Show more\" is clicked"
+msgstr ""
+
+#: widgets/home-faq/widget.php:92
+msgid "Question box"
+msgstr ""
+
+#: widgets/home-faq/widget.php:95
+msgid "Open / close icon"
+msgstr ""
+
+#: widgets/home-faq/widget.php:97
+msgid "Links in answers"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:109
+msgid "Cost explainer points"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:114
+msgid "Put <strong>…</strong> around the point title."
+msgstr ""
+
+#: widgets/home-pricing/widget.php:132
+msgid "Plan layout (columns and gaps)"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:133
+msgid "Plan box"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:134
+msgid "Highlighted plan box"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:135
+msgid "Badge"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:138
+msgid "Price: small part"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:139
+msgid "Plan description"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:141
+msgid "Plan button"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:142
+msgid "Highlighted plan button"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:144
+msgid "Starting prices: title"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:145
+msgid "Starting prices: price tiles"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:146
+msgid "Starting prices: note"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:147
+msgid "Starting prices: link button"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:149
+msgid "Cost explainer: heading"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:150
+msgid "Cost explainer: layout"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:151
+msgid "Cost explainer: point box"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:152
+msgid "Cost explainer: point text"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:153
+msgid "Note under the plans"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:21
+msgid "BWE Pricing Plans"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:49
+msgid "Note under the plans (optional)"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:51 widgets/home-pricing/widget.php:143
+msgid "Starting prices box"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:52
+msgid "Show the box title"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:53 widgets/home-products/widget.php:71 widgets/section-price-list/widget.php:92
+msgid "Box title"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:54
+msgid "Show the note"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:55 widgets/section-contact/widget.php:77
+msgid "Note"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:56
+msgid "Show the link"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:57 widgets/info-card/widget.php:79
+msgid "Link text"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:58
+msgid "Link address"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:60 widgets/home-pricing/widget.php:148
+msgid "Cost explainer box"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:61
+msgid "Green label above the title"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:62 widgets/home-pricing/widget.php:65
+msgid "Leave empty to keep the default. Do not use quote marks."
+msgstr ""
+
+#: widgets/home-pricing/widget.php:64
+msgid "Swipe hint on phones"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:67
+msgid "Box heading"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:75 widgets/page-section/widget.php:130
+msgid "Price plans"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:79 widgets/home-pricing/widget.php:136 widgets/page-section/widget.php:133
+msgid "Plan name"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:81
+msgid "Put <em>…</em> around the small part, such as / project."
+msgstr ""
+
+#: widgets/home-pricing/widget.php:83 widgets/page-section/widget.php:135
+msgid "Short description"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:84 widgets/page-section/widget.php:136
+msgid "Highlight this plan"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:85 widgets/page-section/widget.php:137
+msgid "Badge on the highlighted plan"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:86 widgets/home-pricing/widget.php:140
+msgid "Features"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:89
+msgid "Button look"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:91
+msgid "Automatic"
+msgstr ""
+
+#: widgets/home-pricing/widget.php:99
+msgid "Starting prices rows"
+msgstr ""
+
+#: widgets/home-process/widget.php:21
+msgid "BWE Steps"
+msgstr ""
+
+#: widgets/home-process/widget.php:35
+msgid "1. Dark row of numbered steps"
+msgstr ""
+
+#: widgets/home-process/widget.php:48
+msgid "2. Light checklist with icons and a button"
+msgstr ""
+
+#: widgets/home-process/widget.php:74
+msgid "Note under the button"
+msgstr ""
+
+#: widgets/home-process/widget.php:81
+msgid "Steps"
+msgstr ""
+
+#: widgets/home-process/widget.php:83 widgets/home-process/widget.php:99
+msgid "Step number"
+msgstr ""
+
+#: widgets/home-process/widget.php:84 widgets/home-process/widget.php:100
+msgid "Step title"
+msgstr ""
+
+#: widgets/home-process/widget.php:85 widgets/home-process/widget.php:101
+msgid "Step text"
+msgstr ""
+
+#: widgets/home-process/widget.php:97
+msgid "Step layout (columns and gaps)"
+msgstr ""
+
+#: widgets/home-process/widget.php:98
+msgid "Step box"
+msgstr ""
+
+#: widgets/home-products/widget.php:101
+msgid "Picture type"
+msgstr ""
+
+#: widgets/home-products/widget.php:103
+msgid "No picture"
+msgstr ""
+
+#: widgets/home-products/widget.php:104
+msgid "My picture"
+msgstr ""
+
+#: widgets/home-products/widget.php:105
+msgid "Built-in artwork: video reels"
+msgstr ""
+
+#: widgets/home-products/widget.php:106
+msgid "Built-in artwork: bundle box"
+msgstr ""
+
+#: widgets/home-products/widget.php:107
+msgid "Built-in artwork: migration"
+msgstr ""
+
+#: widgets/home-products/widget.php:110
+msgid "Show the links row"
+msgstr ""
+
+#: widgets/home-products/widget.php:111
+msgid "Links row label"
+msgstr ""
+
+#: widgets/home-products/widget.php:112 widgets/home-products/widget.php:137 widgets/page-section/widget.php:167
+msgid "Links"
+msgstr ""
+
+#: widgets/home-products/widget.php:133 widgets/section-product-card/widget.php:76
+msgid "Picture area"
+msgstr ""
+
+#: widgets/home-products/widget.php:139 widgets/home-testimonials/widget.php:104
+msgid "Slider arrows"
+msgstr ""
+
+#: widgets/home-products/widget.php:141 widgets/home-services/widget.php:122
+msgid "Line under the cards: link"
+msgstr ""
+
+#: widgets/home-products/widget.php:22
+msgid "BWE Product Cards"
+msgstr ""
+
+#: widgets/home-products/widget.php:50 widgets/home-services/widget.php:87
+msgid "Show the line under the cards"
+msgstr ""
+
+#: widgets/home-products/widget.php:51 widgets/home-products/widget.php:140 widgets/home-services/widget.php:88
+msgid "Line under the cards"
+msgstr ""
+
+#: widgets/home-products/widget.php:53 widgets/home-testimonials/widget.php:53
+msgid "Slider and phone layout"
+msgstr ""
+
+#: widgets/home-products/widget.php:54 widgets/home-testimonials/widget.php:54
+msgid "Cards on phones"
+msgstr ""
+
+#: widgets/home-products/widget.php:56 widgets/home-testimonials/widget.php:56
+msgid "Stacked list"
+msgstr ""
+
+#: widgets/home-products/widget.php:57 widgets/home-testimonials/widget.php:57
+msgid "Swipe slider"
+msgstr ""
+
+#: widgets/home-products/widget.php:60 widgets/home-testimonials/widget.php:60
+msgid "Slider on tablets too"
+msgstr ""
+
+#: widgets/home-products/widget.php:61 widgets/home-testimonials/widget.php:61
+msgid "Card width on phones (%)"
+msgstr ""
+
+#: widgets/home-products/widget.php:62 widgets/home-testimonials/widget.php:62
+msgid "Show dots"
+msgstr ""
+
+#: widgets/home-products/widget.php:63 widgets/home-testimonials/widget.php:63
+msgid "Show arrows"
+msgstr ""
+
+#: widgets/home-products/widget.php:65
+msgid "Wording in the video reels artwork"
+msgstr ""
+
+#: widgets/home-products/widget.php:66 widgets/home-products/widget.php:94 widgets/home-products/widget.php:135
+msgid "Product name"
+msgstr ""
+
+#: widgets/home-products/widget.php:67
+msgid "Product price"
+msgstr ""
+
+#: widgets/home-products/widget.php:70
+msgid "Wording in the bundle box artwork"
+msgstr ""
+
+#: widgets/home-products/widget.php:72
+msgid "Message 1"
+msgstr ""
+
+#: widgets/home-products/widget.php:73
+msgid "Message 2"
+msgstr ""
+
+#: widgets/home-products/widget.php:75
+msgid "Wording in the migration artwork"
+msgstr ""
+
+#: widgets/home-products/widget.php:76
+msgid "Old address"
+msgstr ""
+
+#: widgets/home-products/widget.php:77
+msgid "New address"
+msgstr ""
+
+#: widgets/home-products/widget.php:78
+msgid "Step 1"
+msgstr ""
+
+#: widgets/home-products/widget.php:79
+msgid "Step 2"
+msgstr ""
+
+#: widgets/home-products/widget.php:80
+msgid "Step 3"
+msgstr ""
+
+#: widgets/home-products/widget.php:81
+msgid "Progress message"
+msgstr ""
+
+#: widgets/home-products/widget.php:82
+msgid "Finished message"
+msgstr ""
+
+#: widgets/home-products/widget.php:96 widgets/home-products/widget.php:136 widgets/info-card/widget.php:62
+msgid "Description"
+msgstr ""
+
+#: widgets/home-products/widget.php:98
+msgid "Choosing a picture replaces any built-in artwork."
+msgstr ""
+
+#: widgets/home-services/widget.php:100
+msgid "Small tag or bottom label"
+msgstr ""
+
+#: widgets/home-services/widget.php:101
+msgid "Card link"
+msgstr ""
+
+#: widgets/home-services/widget.php:102
+msgid "Icon"
+msgstr ""
+
+#: widgets/home-services/widget.php:102
+msgid "WordPress"
+msgstr ""
+
+#: widgets/home-services/widget.php:102
+msgid "WooCommerce"
+msgstr ""
+
+#: widgets/home-services/widget.php:102
+msgid "Blocks"
+msgstr ""
+
+#: widgets/home-services/widget.php:102
+msgid "Theme"
+msgstr ""
+
+#: widgets/home-services/widget.php:102
+msgid "Apps"
+msgstr ""
+
+#: widgets/home-services/widget.php:102
+msgid "Speed"
+msgstr ""
+
+#: widgets/home-services/widget.php:102
+msgid "Redesign"
+msgstr ""
+
+#: widgets/home-services/widget.php:102
+msgid "Maintenance"
+msgstr ""
+
+#: widgets/home-services/widget.php:103
+msgid "Color group"
+msgstr ""
+
+#: widgets/home-services/widget.php:103
+msgid "Both"
+msgstr ""
+
+#: widgets/home-services/widget.php:119 widgets/section-portfolio/widget.php:66 widgets/section-portfolio/widget.php:92
+msgid "Small tag"
+msgstr ""
+
+#: widgets/home-services/widget.php:120
+msgid "Arrow circle"
+msgstr ""
+
+#: widgets/home-services/widget.php:123
+msgid "First (feature) card box"
+msgstr ""
+
+#: widgets/home-services/widget.php:124 widgets/page-section/widget.php:108
+msgid "Bottom label"
+msgstr ""
+
+#: widgets/home-services/widget.php:21
+msgid "BWE Cards"
+msgstr ""
+
+#: widgets/home-services/widget.php:35
+msgid "1. Service cards with icons"
+msgstr ""
+
+#: widgets/home-services/widget.php:50
+msgid "2. Simple link cards"
+msgstr ""
+
+#: widgets/home-services/widget.php:63
+msgid "3. Feature grid (first card large)"
+msgstr ""
+
+#: widgets/home-services/widget.php:89
+msgid "Background"
+msgstr ""
+
+#: widgets/home-services/widget.php:89
+msgid "Soft gray"
+msgstr ""
+
+#: widgets/home-services/widget.php:89
+msgid "White"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:100
+msgid "Video layout (gaps)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:101
+msgid "Video picture"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:102
+msgid "Name line"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:103
+msgid "Name line: link"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:106
+msgid "Review links line: link"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:107
+msgid "Background (minimal designs)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:108
+msgid "Small label (minimal designs)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:109
+msgid "Heading (minimal designs)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:110
+msgid "Intro text (minimal designs)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:111
+msgid "Customer card (minimal designs)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:113
+msgid "Stars"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:114
+msgid "Name and business (minimal designs)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:115
+msgid "Play button (minimal designs)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:140
+msgid "1. Video testimonials (original)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:141
+msgid "2. Minimal name list"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:142
+msgid "3. Minimal quiet gallery"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:143
+msgid "4. Minimal centered focus"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:145
+msgid "Your testimonials stay when you switch design. The video design shows the video and name only."
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:22
+msgid "BWE Testimonials"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:237 widgets/home-testimonials/widget.php:280
+msgid "Review %d"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:368
+msgid "Play video testimonial from %s"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:368
+msgid "Play video testimonial"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:404
+msgid "Rated %d out of 5"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:426
+msgid "Read the review"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:50
+msgid "Show the review links line"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:51 widgets/home-testimonials/widget.php:105
+msgid "Review links line"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:64
+msgid "Slider on computers when cards do not fit"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:65
+msgid "Cards in view on computers"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:73
+msgid "Testimonials"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:77
+msgid "YouTube video (optional)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:77
+msgid "Paste any YouTube link."
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:78
+msgid "Name and business"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:78
+msgid "Put <strong>…</strong> around the name."
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:79 widgets/home-testimonials/widget.php:112
+msgid "Their words"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:79
+msgid "Shown in the three minimal designs. Use only what the customer really said."
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:80
+msgid "Star rating"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:80
+msgid "No stars"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:80
+msgid "Only choose a rating the customer really gave."
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:81
+msgid "Photo (optional)"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:82
+msgid "Where the review is from"
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:82
+msgid "For example the name of a review site."
+msgstr ""
+
+#: widgets/home-testimonials/widget.php:83
+msgid "Link to the review"
+msgstr ""
+
+#: widgets/info-card/widget.php:28
+msgid "Info Card"
+msgstr ""
+
+#: widgets/info-card/widget.php:38 widgets/showcase-home/widget.php:138
+msgid "Content"
+msgstr ""
+
+#: widgets/info-card/widget.php:44
+msgid "Image"
+msgstr ""
+
+#: widgets/info-card/widget.php:53 widgets/info-card/widget.php:90 widgets/page-section/widget.php:50
+msgid "Title"
+msgstr ""
+
+#: widgets/info-card/widget.php:64
+msgid "Say something about this card."
+msgstr ""
+
+#: widgets/info-card/widget.php:81
+msgid "Read more"
+msgstr ""
+
+#: widgets/page-hero/widget.php:21
+msgid "BWE Page Hero (inner pages)"
+msgstr ""
+
+#: widgets/page-hero/widget.php:29
+msgid "The top of an inner page: heading, text, two buttons and optional jump links. Use it once, as the first widget."
+msgstr ""
+
+#: widgets/page-hero/widget.php:53
+msgid "Scroll hint"
+msgstr ""
+
+#: widgets/page-hero/widget.php:66
+msgid "Short facts under the buttons"
+msgstr ""
+
+#: widgets/page-hero/widget.php:70
+msgid "Fact"
+msgstr ""
+
+#: widgets/page-section/widget.php:103
+msgid "Small cards"
+msgstr ""
+
+#: widgets/page-section/widget.php:114
+msgid "Large cards"
+msgstr ""
+
+#: widgets/page-section/widget.php:149 widgets/showcase-home/widget.php:122 widgets/showcase-home/widget.php:126
+msgid "Section"
+msgstr ""
+
+#: widgets/page-section/widget.php:151 widgets/section-guide/widget.php:50 widgets/section-picture/widget.php:41
+msgid "Anchor name (for #links)"
+msgstr ""
+
+#: widgets/page-section/widget.php:164
+msgid "Headings"
+msgstr ""
+
+#: widgets/page-section/widget.php:27
+msgid "BWE Page Section"
+msgstr ""
+
+#: widgets/page-section/widget.php:39
+msgid "Edit the words, links and pictures of this section. Each row is one part, in page order. To copy the section, duplicate the widget."
+msgstr ""
+
+#: widgets/page-section/widget.php:59
+msgid "Section heading"
+msgstr ""
+
+#: widgets/page-section/widget.php:69
+msgid "Headings and paragraphs"
+msgstr ""
+
+#: widgets/page-section/widget.php:76
+msgid "Lists"
+msgstr ""
+
+#: widgets/page-section/widget.php:77 widgets/section-founder/widget.php:75
+msgid "List items"
+msgstr ""
+
+#: widgets/page-section/widget.php:80
+msgid "Tables"
+msgstr ""
+
+#: widgets/page-section/widget.php:81
+msgid "One row per line, cells separated by |"
+msgstr ""
+
+#: widgets/page-section/widget.php:93 widgets/page-section/widget.php:169
+msgid "Pictures"
+msgstr ""
+
+#: widgets/section-contact/widget.php:21
+msgid "BWE Contact Form Section"
+msgstr ""
+
+#: widgets/section-contact/widget.php:54
+msgid "Form"
+msgstr ""
+
+#: widgets/section-contact/widget.php:55
+msgid "Form shortcode"
+msgstr ""
+
+#: widgets/section-contact/widget.php:56
+msgid "Paste the shortcode of any Contact Form 7 form."
+msgstr ""
+
+#: widgets/section-contact/widget.php:58
+msgid "Note under the intro"
+msgstr ""
+
+#: widgets/section-contact/widget.php:74
+msgid "Form box"
+msgstr ""
+
+#: widgets/section-contact/widget.php:75
+msgid "Field labels"
+msgstr ""
+
+#: widgets/section-contact/widget.php:76
+msgid "Send button"
+msgstr ""
+
+#: widgets/section-founder/widget.php:21
+msgid "BWE About a Person"
+msgstr ""
+
+#: widgets/section-founder/widget.php:50
+msgid "More paragraphs (one per line)"
+msgstr ""
+
+#: widgets/section-founder/widget.php:52
+msgid "Contact card"
+msgstr ""
+
+#: widgets/section-founder/widget.php:54
+msgid "List"
+msgstr ""
+
+#: widgets/section-guide/widget.php:21
+msgid "BWE Article Guide (with contents)"
+msgstr ""
+
+#: widgets/section-guide/widget.php:51 widgets/section-picture/widget.php:42 widgets/section-screenshots/widget.php:51
+msgid "Use a different name for each section on a page."
+msgstr ""
+
+#: widgets/section-guide/widget.php:53
+msgid "Title of the contents list"
+msgstr ""
+
+#: widgets/section-guide/widget.php:61
+msgid "Chapters (the contents list updates itself)"
+msgstr ""
+
+#: widgets/section-guide/widget.php:65 widgets/section-guide/widget.php:87
+msgid "Chapter number"
+msgstr ""
+
+#: widgets/section-guide/widget.php:66 widgets/section-guide/widget.php:88
+msgid "Chapter title"
+msgstr ""
+
+#: widgets/section-guide/widget.php:67 widgets/section-guide/widget.php:89
+msgid "Chapter text"
+msgstr ""
+
+#: widgets/section-guide/widget.php:84
+msgid "Contents list box"
+msgstr ""
+
+#: widgets/section-guide/widget.php:85
+msgid "Contents list title"
+msgstr ""
+
+#: widgets/section-guide/widget.php:86
+msgid "Contents list links"
+msgstr ""
+
+#: widgets/section-guide/widget.php:90
+msgid "Links in chapters"
+msgstr ""
+
+#: widgets/section-picture/widget.php:21
+msgid "BWE Large Picture"
+msgstr ""
+
+#: widgets/section-picture/widget.php:34
+msgid "Picture for computers and tablets"
+msgstr ""
+
+#: widgets/section-picture/widget.php:38
+msgid "Picture for phones"
+msgstr ""
+
+#: widgets/section-portfolio/widget.php:21
+msgid "BWE Portfolio Grid"
+msgstr ""
+
+#: widgets/section-portfolio/widget.php:60
+msgid "Projects"
+msgstr ""
+
+#: widgets/section-portfolio/widget.php:65 widgets/section-portfolio/widget.php:90
+msgid "Project name"
+msgstr ""
+
+#: widgets/section-portfolio/widget.php:68
+msgid "Project link"
+msgstr ""
+
+#: widgets/section-portfolio/widget.php:69 widgets/section-portfolio/widget.php:89 widgets/section-screenshots/widget.php:73
+msgid "Screenshot"
+msgstr ""
+
+#: widgets/section-portfolio/widget.php:87
+msgid "Project layout (columns and gaps)"
+msgstr ""
+
+#: widgets/section-portfolio/widget.php:88
+msgid "Project box"
+msgstr ""
+
+#: widgets/section-portfolio/widget.php:91
+msgid "Project number"
+msgstr ""
+
+#: widgets/section-price-list/widget.php:21
+msgid "BWE Price List"
+msgstr ""
+
+#: widgets/section-price-list/widget.php:60
+msgid "Price boxes"
+msgstr ""
+
+#: widgets/section-price-list/widget.php:68
+msgid "Prices"
+msgstr ""
+
+#: widgets/section-price-list/widget.php:69 widgets/section-price-list/widget.php:96
+msgid "Bottom price line"
+msgstr ""
+
+#: widgets/section-price-list/widget.php:89
+msgid "Box layout (columns and gaps)"
+msgstr ""
+
+#: widgets/section-price-list/widget.php:90
+msgid "Price box"
+msgstr ""
+
+#: widgets/section-price-list/widget.php:91
+msgid "Small label on box"
+msgstr ""
+
+#: widgets/section-price-list/widget.php:93
+msgid "Box text"
+msgstr ""
+
+#: widgets/section-price-list/widget.php:94
+msgid "Price rows"
+msgstr ""
+
+#: widgets/section-price-list/widget.php:95
+msgid "Amounts"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:22
+msgid "BWE Product Card"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:31
+msgid "Card content"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:35
+msgid "Product name: heading level (for SEO)"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:48
+msgid "How the picture fits"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:50
+msgid "Fill the area"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:51
+msgid "Show the whole picture"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:55
+msgid "Price, links and button"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:56
+msgid "Show the price or links row"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:57
+msgid "Row label"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:58
+msgid "Price or links"
+msgstr ""
+
+#: widgets/section-product-card/widget.php:80
+msgid "Price or links row"
+msgstr ""
+
+#: widgets/section-screenshots/widget.php:21
+msgid "BWE Screenshot Tour"
+msgstr ""
+
+#: widgets/section-screenshots/widget.php:53
+msgid "Text in the window bar"
+msgstr ""
+
+#: widgets/section-screenshots/widget.php:69
+msgid "Tab box"
+msgstr ""
+
+#: widgets/section-screenshots/widget.php:70
+msgid "Tab number"
+msgstr ""
+
+#: widgets/section-screenshots/widget.php:71 widgets/section-screenshots/widget.php:82 widgets/section-screenshots/widget.php:124
+msgid "Tab name"
+msgstr ""
+
+#: widgets/section-screenshots/widget.php:72
+msgid "Window bar text"
+msgstr ""
+
+#: widgets/section-screenshots/widget.php:83 widgets/section-screenshots/widget.php:125
+msgid "Tab description"
+msgstr ""
+
+#: widgets/section-screenshots/widget.php:87 widgets/section-screenshots/widget.php:122
+msgid "Screenshots"
+msgstr ""
+
+#: widgets/section-text-image/widget.php:21
+msgid "BWE Text and Picture"
+msgstr ""
+
+#: widgets/section-text-image/widget.php:34
+msgid "Text and button"
+msgstr ""
+
+#: widgets/section-text/widget.php:21
+msgid "BWE Text Section"
+msgstr ""
+
+#: widgets/section-text/widget.php:54
+msgid "Page text"
+msgstr ""
+
+#: widgets/section-text/widget.php:55 widgets/section-text/widget.php:77
+msgid "Note under the text"
+msgstr ""
+
+#: widgets/section-text/widget.php:56
+msgid "Text, lists and tables"
+msgstr ""
+
+#: widgets/section-text/widget.php:73
+msgid "Headings inside the text"
+msgstr ""
+
+#: widgets/section-text/widget.php:75
+msgid "Table header cells"
+msgstr ""
+
+#: widgets/section-text/widget.php:76
+msgid "Table cells"
+msgstr ""
+
+#: widgets/showcase-home/widget.php:108
+msgid "One link per line: Label|/address/"
+msgstr ""
+
+#: widgets/showcase-home/widget.php:32
+msgid "BWE Showcase Home"
+msgstr ""

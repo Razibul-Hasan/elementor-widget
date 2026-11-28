@@ -1,0 +1,21 @@
+.bweew-info-card {
+	padding: 24px;
+	border: 1px solid #e2e4e7;
+	border-radius: 8px;
+
+	&__image {
+		display: block;
+		max-width: 100%;
+		height: auto;
+		margin-bottom: 16px;
+	}
+
+	&__title {
+		margin: 0 0 8px;
+	}
+
+	&__link {
+		display: inline-block;
+		margin-top: 8px;
+	}
+}

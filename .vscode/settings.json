@@ -1,0 +1,22 @@
+{
+	"intelephense.stubs": [
+		"Core",
+		"ctype",
+		"date",
+		"filter",
+		"hash",
+		"json",
+		"mbstring",
+		"pcre",
+		"SPL",
+		"standard",
+		"wordpress"
+	],
+	"intelephense.environment.includePaths": [
+		"../elementor",
+		"../../../wp-includes",
+		"../../../wp-admin"
+	],
+	"eslint.validate": [ "javascript", "javascriptreact" ],
+	"files.eol": "\n"
+}

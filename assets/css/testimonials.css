@@ -1,0 +1,526 @@
+/* BWE Testimonials: the three minimal designs (list, gallery, focus). The video design uses the site's own styles.
+   One idea throughout: white space, black type, no boxes, and lime only as a small accent. */
+
+.elementor-widget-bweew-home-testimonials .bweew-tm {
+	--tm-ink: #0e0f0c;
+	--tm-muted: #66685f;
+	--tm-line: #e6e7e0;
+	--tm-lime: #c8ff3d;
+	box-sizing: border-box;
+	width: 100%;
+	padding: clamp(72px, 9vw, 136px) clamp(20px, 4vw, 40px);
+	background: #fff;
+	color: var(--tm-ink);
+	text-align: left;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm :where(ul, li, blockquote, p, figure, header, h1, h2, h3) {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	list-style: none;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__wrap {
+	max-width: 1120px;
+	margin: 0 auto;
+}
+
+/* ---- Heading ---- */
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__head {
+	max-width: 760px;
+	margin-bottom: clamp(48px, 6vw, 80px);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__head--split {
+	max-width: none;
+	display: grid;
+	grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+	align-items: end;
+	column-gap: 64px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm .bweew-tm__eyebrow {
+	margin-bottom: 14px;
+	color: var(--tm-muted);
+	font-size: 15px;
+	line-height: 1.5;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm .bweew-tm__title {
+	color: var(--tm-ink);
+	font-size: clamp(34px, 4.2vw, 56px);
+	font-weight: 700;
+	line-height: 1.1;
+	letter-spacing: -0.022em;
+	text-wrap: balance;
+}
+
+/* The one touch of colour in the heading: a thin lime line under the highlighted words. */
+.elementor-widget-bweew-home-testimonials .bweew-tm .bweew-tm__title em {
+	padding: 0;
+	background: linear-gradient(var(--tm-lime), var(--tm-lime)) 0 94% / 100% 0.14em no-repeat;
+	color: inherit;
+	font-style: normal;
+	animation: none;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm .bweew-tm__intro {
+	max-width: 52ch;
+	margin-top: 18px;
+	color: var(--tm-muted);
+	font-size: 17px;
+	line-height: 1.7;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__head--split .bweew-tm__intro {
+	margin-top: 0;
+}
+
+/* ---- Shared parts ---- */
+
+/* The site picks fonts through these variables: the big lines get the heading font. */
+.elementor-widget-bweew-home-testimonials .bweew-tm :is(.bweew-tm__row-name, .bweew-tm__name, .bweew-tm__focus .bweew-tm__quote:not(.bweew-tm__quote--long) p) {
+	--bwe-text-font: var(--bwe-site-font);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__stars {
+	font-size: 16px;
+	line-height: 1;
+	letter-spacing: 3px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__stars span {
+	opacity: 0.2;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__quote p {
+	font-size: 17px;
+	line-height: 1.7;
+	overflow-wrap: break-word;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__quote p + p {
+	margin-top: 12px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__person {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__photo {
+	flex: none;
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__who {
+	min-width: 0;
+	color: var(--tm-muted);
+	font-size: 15px;
+	line-height: 1.6;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__who strong {
+	display: block;
+	color: var(--tm-ink);
+	font-size: 17px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm .bweew-tm__who a,
+.elementor-widget-bweew-home-testimonials .bweew-tm .bweew-tm__more a {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-color: rgba(14, 15, 12, 0.25);
+	text-underline-offset: 4px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__source {
+	display: block;
+	font-size: 14px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm .bweew-tm__more {
+	margin-top: clamp(48px, 6vw, 72px);
+	color: var(--tm-muted);
+	font-size: 15px;
+	text-align: center;
+}
+
+/* The upright picture. Its play button is small and white, in a corner, out of the face's way. */
+.elementor-widget-bweew-home-testimonials .bweew-tm__frame {
+	position: relative;
+	overflow: hidden;
+	width: 100%;
+	aspect-ratio: 4 / 5;
+	border-radius: 14px;
+	background: #eeefe9;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__frame img,
+.elementor-widget-bweew-home-testimonials .bweew-tm__frame iframe {
+	display: block;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	border: 0;
+	object-fit: cover;
+	object-position: 50% 34%;
+}
+
+/* A playing video takes its own upright shape. */
+.elementor-widget-bweew-home-testimonials .bweew-tm__item.is-playing .bweew-tm__frame {
+	aspect-ratio: 9 / 16;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm button.bweew-tm__play {
+	display: block;
+	width: 100%;
+	height: 100%;
+	min-height: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	cursor: pointer;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm button.bweew-tm__play:focus-visible {
+	outline: 3px solid var(--tm-ink);
+	outline-offset: -3px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__icon {
+	position: absolute;
+	bottom: 16px;
+	left: 16px;
+	width: 52px;
+	height: 52px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__icon::after {
+	position: absolute;
+	top: 50%;
+	left: 54%;
+	border-style: solid;
+	border-width: 8px 0 8px 13px;
+	border-color: transparent transparent transparent var(--tm-ink);
+	content: "";
+	translate: -50% -50%;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__play:hover .bweew-tm__icon {
+	background: var(--tm-lime);
+}
+
+/* ---- Switching (name list and centered) ---- */
+
+/* With the script, the slides share one place and only the chosen one shows. */
+.elementor-widget-bweew-home-testimonials .bweew-tm__slides {
+	display: grid;
+	gap: 48px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__stage.is-js .bweew-tm__slide {
+	grid-area: 1 / 1;
+	visibility: hidden;
+	opacity: 0;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__stage.is-js .bweew-tm__slide.is-active {
+	visibility: visible;
+	opacity: 1;
+}
+
+/* =====================================================================
+   2. Name list
+   ===================================================================== */
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__index {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 380px);
+	align-items: start;
+	gap: clamp(40px, 7vw, 112px);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__rows {
+	border-top: 1px solid var(--tm-line);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__rows li {
+	border-bottom: 1px solid var(--tm-line);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm button.bweew-tm__row {
+	position: relative;
+	display: block;
+	width: 100%;
+	min-height: 0;
+	margin: 0;
+	padding: clamp(24px, 3vw, 38px) 56px clamp(24px, 3vw, 38px) 0;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	box-shadow: none;
+	color: #b4b6ac;
+	text-align: left;
+	white-space: normal;
+	cursor: pointer;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm .bweew-tm__row-name {
+	display: block;
+	font-size: clamp(34px, 5vw, 68px);
+	font-weight: 700;
+	line-height: 1.12;
+	letter-spacing: -0.028em;
+	overflow-wrap: break-word;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__row-about {
+	display: block;
+	margin-top: 8px;
+	color: var(--tm-muted);
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 1.6;
+}
+
+/* The chosen name turns black and gets a lime dot: that is the whole effect. */
+.elementor-widget-bweew-home-testimonials .bweew-tm button.bweew-tm__row[aria-pressed="true"],
+.elementor-widget-bweew-home-testimonials .bweew-tm button.bweew-tm__row:hover,
+.elementor-widget-bweew-home-testimonials .bweew-tm button.bweew-tm__row:focus-visible {
+	background: none;
+	color: var(--tm-ink);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__row::after {
+	position: absolute;
+	top: 50%;
+	right: 6px;
+	width: 22px;
+	height: 22px;
+	border-radius: 50%;
+	background: var(--tm-lime);
+	content: "";
+	scale: 0;
+	translate: 0 -50%;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__row[aria-pressed="true"]::after {
+	scale: 1;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm button.bweew-tm__row:focus-visible {
+	outline: 2px solid var(--tm-ink);
+	outline-offset: 4px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__index .bweew-tm__slide {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+	min-width: 0;
+}
+
+/* =====================================================================
+   3. Quiet gallery
+   ===================================================================== */
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__gallery {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 360px));
+	justify-content: center;
+	align-items: start;
+	gap: clamp(48px, 6vw, 72px) clamp(24px, 4vw, 56px);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__shot {
+	display: flex;
+	flex-direction: column;
+	gap: 22px;
+	min-width: 0;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__caption {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+/* Words only: a single lime rule stands where the picture would be. */
+.elementor-widget-bweew-home-testimonials .bweew-tm__shot--words {
+	padding-top: 28px;
+	border-top: 3px solid var(--tm-lime);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__shot--words .bweew-tm__quote p {
+	font-size: 21px;
+	line-height: 1.6;
+}
+
+/* With a mouse, pictures rest in black and white and wake up in colour. Touch screens show colour. */
+@media (hover: hover) {
+	.elementor-widget-bweew-home-testimonials .bweew-tm__shot .bweew-tm__frame img {
+		filter: grayscale(1);
+	}
+
+	.elementor-widget-bweew-home-testimonials .bweew-tm__shot:is(:hover, :focus-within) .bweew-tm__frame img {
+		filter: none;
+	}
+}
+
+/* =====================================================================
+   4. Centered focus
+   ===================================================================== */
+
+.elementor-widget-bweew-home-testimonials .bweew-tm--focus .bweew-tm__head {
+	display: block;
+	max-width: 760px;
+	margin-right: auto;
+	margin-left: auto;
+	text-align: center;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm--focus .bweew-tm__intro {
+	margin-right: auto;
+	margin-left: auto;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__focus .bweew-tm__slide {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 32px;
+	min-width: 0;
+	text-align: center;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__focus .bweew-tm__frame {
+	/* Sized by the screen's height, so picture, name and links fit in one view. */
+	width: clamp(240px, calc((100vh - 460px) * 0.8), 320px);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__focus .bweew-tm__body {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 14px;
+	max-width: 820px;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__focus .bweew-tm__quote p {
+	font-size: clamp(23px, 2.6vw, 34px);
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: -0.01em;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__focus .bweew-tm__quote--long p {
+	font-size: clamp(18px, 1.5vw, 21px);
+	font-weight: 400;
+	line-height: 1.7;
+	letter-spacing: 0;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm .bweew-tm__name {
+	font-size: clamp(34px, 4.4vw, 56px);
+	font-weight: 700;
+	line-height: 1.1;
+	letter-spacing: -0.025em;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__focus .bweew-tm__person {
+	justify-content: center;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__tabs {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 4px 36px;
+	margin-top: 40px;
+	padding-top: 12px;
+	border-top: 1px solid var(--tm-line);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__tabs button.bweew-tm__tab {
+	min-height: 48px;
+	margin: 0;
+	padding: 10px 2px;
+	border: 0;
+	border-bottom: 3px solid transparent;
+	border-radius: 0;
+	background: none;
+	box-shadow: none;
+	color: var(--tm-muted);
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__tabs button.bweew-tm__tab[aria-pressed="true"] {
+	border-bottom-color: var(--tm-lime);
+	color: var(--tm-ink);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__tabs button.bweew-tm__tab:hover {
+	background: none;
+	color: var(--tm-ink);
+}
+
+.elementor-widget-bweew-home-testimonials .bweew-tm__tabs button.bweew-tm__tab:focus-visible {
+	outline: 2px solid var(--tm-ink);
+	outline-offset: 3px;
+}
+
+/* ---- Smaller screens ---- */
+
+@media (max-width: 900px) {
+	.elementor-widget-bweew-home-testimonials .bweew-tm__head--split {
+		grid-template-columns: minmax(0, 1fr);
+		row-gap: 18px;
+	}
+}
+
+@media (max-width: 767px) {
+	/* The chosen video sits above the names, so a tap changes what is right there. */
+	.elementor-widget-bweew-home-testimonials .bweew-tm__index {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 32px;
+	}
+
+	.elementor-widget-bweew-home-testimonials .bweew-tm__index .bweew-tm__slides {
+		order: -1;
+		width: 100%;
+		max-width: 360px;
+		margin: 0 auto;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.elementor-widget-bweew-home-testimonials .bweew-tm__stage.is-js .bweew-tm__slide {
+		transition: opacity 0.4s, visibility 0.4s;
+	}
+
+	.elementor-widget-bweew-home-testimonials .bweew-tm__row {
+		transition: color 0.25s;
+	}
+
+	.elementor-widget-bweew-home-testimonials .bweew-tm__row::after {
+		transition: scale 0.25s;
+	}
+
+	.elementor-widget-bweew-home-testimonials .bweew-tm__frame img {
+		transition: filter 0.4s;
+	}
+}

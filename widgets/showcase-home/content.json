@@ -1,0 +1,444 @@
+{
+	"hero": {
+		"badge": "WordPress & Shopify experts",
+		"title": "Best Web Developer for WordPress & Shopify Sites That",
+		"highlight": "Actually Sell",
+		"text": "We build fast, SEO-ready WordPress websites and Shopify stores designed to turn visitors into paying customers. We don’t just install themes. We’ve also developed three free WordPress plugins, so you’re working with developers who understand the code behind your website.",
+		"button": "Claim my free audit",
+		"button_url": "/contact/",
+		"button2": "See pricing",
+		"button2_url": "#pricing",
+		"image": "/wp-content/uploads/2026/10/Custom-WordPress-website-design-1024x768.png",
+		"image_alt": "Custom WordPress website design concept for a roofing company",
+		"image2": "/wp-content/uploads/2026/10/Shopify-store-design-and-development-1024x768.png",
+		"image2_alt": "Shopify store design and development concept for a skincare brand",
+		"chip": "Fixed price in writing",
+		"chip2": "Direct developer access",
+		"chip3": "Replies in under 2 hours",
+		"ticker": "Custom WordPress\nWooCommerce\nGutenberg blocks\nShopify themes\nSpeed optimization\nAI SEO\nRedesign\nMaintenance"
+	},
+	"services": {
+		"eyebrow": "Our services",
+		"title": "Web Development Services to",
+		"highlight": "Scale Your Online Business",
+		"text": "From custom website development to speed optimization and SEO, BestWebExpert offers web development services to build, improve, and maintain your online presence.",
+		"items": [
+			{
+				"icon": "code",
+				"tag": "WordPress",
+				"name": "Custom WordPress Development",
+				"desc": "Fast, flexible WordPress websites built around your brand and business needs.",
+				"url": "/best-wordpress-expert/"
+			},
+			{
+				"icon": "cart",
+				"tag": "WordPress",
+				"name": "WooCommerce Development",
+				"desc": "Custom WooCommerce stores with better shopping experiences and functionality.",
+				"url": "/woocommerce-development/"
+			},
+			{
+				"icon": "blocks",
+				"tag": "WordPress",
+				"name": "Gutenberg Block Development",
+				"desc": "Reusable WordPress blocks that make creating and editing pages easier.",
+				"url": "/best-wordpress-expert/"
+			},
+			{
+				"icon": "palette",
+				"tag": "Shopify",
+				"name": "Shopify Theme Customization",
+				"desc": "Custom Shopify sections, product pages, and storefront designs.",
+				"url": "/shopify-theme-customization/"
+			},
+			{
+				"icon": "plug",
+				"tag": "Shopify",
+				"name": "Shopify App Integration",
+				"desc": "Connect and configure apps for reviews, subscriptions, upsells, and more.",
+				"url": "/shopify-app-development/"
+			},
+			{
+				"icon": "gauge",
+				"tag": "WordPress + Shopify",
+				"name": "Website Speed Optimization",
+				"desc": "Improve loading performance and Core Web Vitals across your site.",
+				"url": "/wordpress-speed-optimization/"
+			},
+			{
+				"icon": "spark",
+				"tag": "WordPress + Shopify",
+				"name": "AI SEO",
+				"desc": "Optimize site structure and content that boosts AI search visibility.",
+				"url": "/wordpress-and-shopify-services/"
+			},
+			{
+				"icon": "refresh",
+				"tag": "WordPress + Shopify",
+				"name": "Website Redesign",
+				"desc": "Refresh outdated websites with modern, mobile-friendly designs.",
+				"url": "/wordpress-and-shopify-services/"
+			},
+			{
+				"icon": "shield",
+				"tag": "WordPress + Shopify",
+				"name": "Website Maintenance",
+				"desc": "Keep your website updated, secure, and running smoothly.",
+				"url": "/wordpress-maintenance/"
+			}
+		],
+		"note": "Need something else?",
+		"link": "Explore all our web design and development services",
+		"link_url": "/wordpress-and-shopify-services/"
+	},
+	"experts": {
+		"eyebrow": "WordPress & Shopify experts",
+		"title": "Looking for the Best WordPress & Shopify Experts?",
+		"highlight": "We Can Help.",
+		"text": "Need a professional business website or an online store ready to sell? Our WordPress developers and Shopify experts handle everything from design and development to optimization and launch. Explore our services and find the right solution for your business.",
+		"items": [
+			{
+				"tag": "WordPress",
+				"name": "Custom WordPress Development",
+				"url": "/best-wordpress-expert/",
+				"desc": "Hire the best WordPress expert for a custom website built for speed, search rankings and easy editing, whether you run a service business, an agency or an online store.",
+				"links": "WooCommerce development|/woocommerce-development/\nWordPress speed optimization|/wordpress-speed-optimization/\nWordPress migration|/wordpress-migration/\nHacked site & malware removal|/wordpress-malware-removal/\nMaintenance & care plans|/wordpress-maintenance/",
+				"price_label": "Starting at",
+				"price": "$250",
+				"button": "See WordPress pricing",
+				"button_url": "/pricing/#wordpress-prices",
+				"image": "/wp-content/uploads/2026/10/Custom-WordPress-website-design-1024x768.png",
+				"image_alt": "Custom WordPress website design concept for a roofing company"
+			},
+			{
+				"tag": "Shopify",
+				"name": "Shopify Store Design & Development",
+				"url": "/best-shopify-expert/",
+				"desc": "Hire the best Shopify expert for a store that looks premium and turns browsers into buyers, from first setup to checkout tweaks and app integrations.",
+				"links": "Shopify store setup|/shopify-store-setup/\nShopify theme customization|/shopify-theme-customization/\nShopify speed optimization|/shopify-speed-optimization/\nMigrate to Shopify|/migrate-to-shopify/",
+				"price_label": "Starting at",
+				"price": "$250",
+				"button": "See Shopify pricing",
+				"button_url": "/pricing/#shopify-prices",
+				"image": "/wp-content/uploads/2026/10/Shopify-store-design-and-development-1024x768.png",
+				"image_alt": "Shopify store design and development concept for a skincare brand"
+			}
+		]
+	},
+	"why": {
+		"eyebrow": "Why BestWebExpert",
+		"title": "What Makes Us",
+		"highlight": "The Right Website Development Agency",
+		"text": "Hiring the best web developer shouldn’t mean hoping for the best. We check these six lines on every WordPress website and Shopify store we build, whatever the budget, before anything goes live.",
+		"items": [
+			{
+				"icon": "gauge",
+				"name": "Speed",
+				"desc": "Images, code, fonts and caching tuned until pages feel instant on a mid-range phone, not just on our desktop.",
+				"stat": "Core Web Vitals: pass"
+			},
+			{
+				"icon": "phone",
+				"name": "Mobile-first design",
+				"desc": "Laid out for thumbs first, then scaled up for tablets and desktops, and tested on real devices.",
+				"stat": "360px and up"
+			},
+			{
+				"icon": "spark",
+				"name": "SEO foundations",
+				"desc": "Clean headings, schema markup, an XML sitemap, metadata and internal links, all set up before launch.",
+				"stat": "Schema + sitemap"
+			},
+			{
+				"icon": "target",
+				"name": "Built to convert",
+				"desc": "Every page has one job and one clear call to action. Forms and checkout are tested end to end.",
+				"stat": "1 goal per page"
+			},
+			{
+				"icon": "refresh",
+				"name": "Safe migrations",
+				"desc": "Moving from Wix, Squarespace, WooCommerce or an old theme? Your products, customers, orders and URLs come with you.",
+				"stat": "301 for every old URL"
+			},
+			{
+				"icon": "shield",
+				"name": "Care after launch",
+				"desc": "Updates, backups and security checks keep your WordPress website or Shopify store healthy while you run the business.",
+				"stat": "Backups + updates"
+			}
+		],
+		"note": "Want your current site checked against this list?",
+		"link": "Get a free audit",
+		"link_url": "/contact/"
+	},
+	"testimonials": {
+		"eyebrow": "Testimonials",
+		"title": "Here’s What",
+		"highlight": "Our Customers Say",
+		"text": "Business owners looking for a top web developer hire us to build, fix and grow their WordPress websites and Shopify stores. Hear it from them, in under a minute.",
+		"items": [
+			{
+				"video": "LlD2xDq5z_c",
+				"name": "Aaron Boyer",
+				"company": "TrueSpring Recovery",
+				"url": "https://recovery.truespring.co.uk/",
+				"project": "Shopify store"
+			},
+			{
+				"video": "vfCp8cDFIxs",
+				"name": "Johny Richardson",
+				"company": "Focus Photography",
+				"url": "https://focusphotography.ru/",
+				"project": "WordPress & WooCommerce website"
+			}
+		],
+		"note": "Read every review on",
+		"link": "Fiverr",
+		"link_url": "https://www.fiverr.com/razibul_hasan",
+		"note2": "or see our job history on",
+		"link2": "Upwork",
+		"link2_url": "https://www.upwork.com/freelancers/~016283b7c5d2f22ff0"
+	},
+	"pricing": {
+		"eyebrow": "Pricing",
+		"title": "Transparent Pricing.",
+		"highlight": "Zero Surprise Invoices.",
+		"text": "Every WordPress and Shopify development package comes with a fixed quote before we start, so you know exactly what you’re paying for — and exactly what you’re getting.",
+		"items": [
+			{
+				"name": "Starter",
+				"price": "$250",
+				"unit": "/ project",
+				"desc": "For new businesses that need a sharp, professional website, fast.",
+				"features": "WordPress website, up to 5 pages\nMobile-first, responsive design\nOn-page SEO & analytics setup\nContact form & social links\n14 days of free support",
+				"button": "Choose Starter",
+				"url": "/contact/",
+				"badge": ""
+			},
+			{
+				"name": "Growth",
+				"price": "$599",
+				"unit": "/ project",
+				"desc": "For brands ready to turn traffic into serious revenue.",
+				"features": "Up to 15 pages or a full online store\nWordPress, WooCommerce or Shopify\nSpeed optimization (90+ PageSpeed)\nConversion-focused page layouts\n30 days of free support",
+				"button": "Choose Growth",
+				"url": "/contact/",
+				"badge": "Most popular"
+			},
+			{
+				"name": "Custom",
+				"price": "Let’s talk",
+				"unit": "",
+				"desc": "For complex builds, custom functionality and big ambitions.",
+				"features": "Custom plugins, apps & integrations\nPlatform migrations\nShopify Plus & headless builds\nOngoing growth retainer\nPriority support",
+				"button": "Get a custom quote",
+				"url": "/contact/",
+				"badge": ""
+			}
+		],
+		"starting_title": "Starting prices",
+		"starting": "WordPress website|from $250|/pricing/#wordpress-prices\nShopify store|from $250|/pricing/#shopify-prices\nWooCommerce store|from $400|/pricing/#wordpress-prices",
+		"starting_note": "You’ll get a fixed, written quote after your free strategy call.",
+		"link": "See every plan and price",
+		"link_url": "/pricing/",
+		"cost_title": "How much does a website really cost? (The honest answer)",
+		"cost": "Pages and features.|A five-page business site is a very different project from a 500-product store with subscriptions. The more pages, templates and custom features you need, the more design and development time it takes.\nPlatform and integrations.|WordPress usually means lower running costs and more flexibility, while Shopify bundles hosting and checkout into a monthly plan. CRM, booking or inventory integrations add development time on either platform.\nContent, SEO and migration.|Need help writing copy, moving thousands of products or protecting your existing Google rankings? We plan for it up front, so there are no surprise invoices halfway through your project."
+	},
+	"audience": {
+		"eyebrow": "Who we build for",
+		"title": "Built for Businesses That",
+		"highlight": "Sell or Book Online",
+		"text": "We’ve built WordPress websites and Shopify stores for businesses of every size. Find yours below to see how we’d approach it.",
+		"items": [
+			{
+				"icon": "cart",
+				"name": "E-commerce brands",
+				"desc": "Fast product pages, smart upsells and a checkout that turns carts into orders.",
+				"tag": "Shopify · WooCommerce",
+				"url": "/best-shopify-expert/"
+			},
+			{
+				"icon": "pin",
+				"name": "Local service businesses",
+				"desc": "Roofers, dentists, lawyers and cleaners: sites that rank in local search and turn visits into booked calls.",
+				"tag": "WordPress",
+				"url": "/best-wordpress-expert/"
+			},
+			{
+				"icon": "target",
+				"name": "Coaches & consultants",
+				"desc": "Personal brand sites with online booking, lead magnets and email capture.",
+				"tag": "WordPress",
+				"url": "/best-wordpress-expert/"
+			},
+			{
+				"icon": "cup",
+				"name": "Restaurants & hospitality",
+				"desc": "Menus, reservations and online ordering that work on every phone.",
+				"tag": "WordPress",
+				"url": "/best-wordpress-expert/"
+			},
+			{
+				"icon": "heart",
+				"name": "Health & beauty brands",
+				"desc": "Stores that build trust, show real results and sell subscriptions.",
+				"tag": "Shopify",
+				"url": "/best-shopify-expert/"
+			},
+			{
+				"icon": "rocket",
+				"name": "Startups & SaaS",
+				"desc": "Landing pages and marketing sites that explain your product in seconds and drive sign-ups.",
+				"tag": "WordPress",
+				"url": "/best-wordpress-expert/"
+			}
+		]
+	},
+	"process": {
+		"eyebrow": "How it works",
+		"title": "Launch in as Little as 21 Days.",
+		"highlight": "Here’s Exactly How.",
+		"items": [
+			{
+				"name": "Free strategy call",
+				"desc": "Tell us your goals. We audit your current site and give you a clear plan, timeline and fixed price."
+			},
+			{
+				"name": "Design you’ll love",
+				"desc": "See your new website before any code is written. We refine the design until you love every page."
+			},
+			{
+				"name": "Build & optimize",
+				"desc": "Fast, SEO-ready code, tested on every device, with forms and tracking checked before launch."
+			},
+			{
+				"name": "Launch & grow",
+				"desc": "We go live, train your team and keep improving your traffic and sales month after month."
+			}
+		]
+	},
+	"products": {
+		"eyebrow": "Our products",
+		"title": "We Don’t Just Build Sites.",
+		"highlight": "We Ship Plugins.",
+		"text": "Anyone can show a mockup. We build and maintain three free WordPress plugins. Two power WooCommerce stores, and you can shop their six live demo stores right now. The third moves and backs up whole WordPress sites.",
+		"items": [
+			{
+				"art": "reels",
+				"badge": "Free WooCommerce plugin",
+				"name": "ProductReels",
+				"desc": "Shoppable video reels for WooCommerce: product videos in carousels, stories, grids and popups, with a live visual editor and click analytics.",
+				"demos_label": "Live demos",
+				"demos": "Shop the look|/shop-the-look/\nLookbook|/lookbook/\nReel layouts|/reel-layouts/",
+				"button": "Explore ProductReels",
+				"url": "/productreels/"
+			},
+			{
+				"art": "boxes",
+				"badge": "Free WooCommerce plugin",
+				"name": "ProductBoxes",
+				"desc": "Build-your-own boxes and mix-and-match bundles for WooCommerce, with tiered discounts, gift options and box analytics.",
+				"demos_label": "Live demos",
+				"demos": "Capsule wardrobe|/capsule-wardrobe-box/\nGift box|/gift-box-builder/\nAny 3 shirts|/shirt-bundle/",
+				"button": "Explore ProductBoxes",
+				"url": "/productboxes/"
+			},
+			{
+				"art": "migrate",
+				"badge": "Free WordPress plugin",
+				"name": "MigrateLift",
+				"desc": "Migration, backup and restore for WordPress: your database and wp-content in one archive, automatic URL replacement and scheduled daily backups.",
+				"demos_label": "Take a look",
+				"demos": "Screenshots|/migrate-lift/#screenshots\nHow it works|/migrate-lift/#how",
+				"button": "Explore MigrateLift",
+				"url": "/migrate-lift/"
+			}
+		],
+		"note": "Want to see client work too?",
+		"link": "Browse the full portfolio",
+		"link_url": "/portfolio/"
+	},
+	"about": {
+		"eyebrow": "About BestWebExpert",
+		"title": "Why Smart Brands Choose Best Web Expert for",
+		"highlight": "WordPress and Shopify Development",
+		"body": "<p>BestWebExpert is a specialist web design and development studio focused on WordPress and Shopify, built to be the best website development agency for businesses that sell or book online. We build fast, secure and SEO-friendly websites designed to turn visitors into customers.</p>\n<p>Whether you need a webdev expert for one quick fix or the best webdev team for a full build, every project starts with your business goals. To us, the best web development comes down to performance, user experience and what matters most: growing your business. <a href=\"/contact/\">Tell us about your project</a>.</p>\n<p>We also develop WordPress plugins, with <a href=\"#work\">three free plugins</a> available on WordPress.org, and we share practical <a href=\"/wordpress-and-shopify-tips/\">web design and SEO tips</a> on our blog.</p>",
+		"list_title": "What you get with every project",
+		"list": "WordPress and Shopify specialists\nFixed pricing with no hourly surprises\nDirect access to your developer\nFast, SEO-friendly development\n100% ownership of your website and code\nOngoing support after launch",
+		"button": "Start my project",
+		"button_url": "/contact/"
+	},
+	"faq": {
+		"eyebrow": "FAQ",
+		"title": "Frequently Asked Questions About",
+		"highlight": "Web Development Services",
+		"text": "Choosing the right developer involves more than comparing prices. Here are answers to common questions about hiring web developers, WordPress and Shopify development, website costs, and building a website at BestWebExpert.",
+		"button": "Ask a question",
+		"button_url": "/contact/",
+		"items": [
+			{
+				"question": "How do I choose the best web developer for my business?",
+				"answer": "<p>The best web developer for your business should understand your goals, have proven experience with your preferred platform, and offer more than an attractive website design.</p>\n<p>Before hiring, look for these qualities:</p>\n<ul>\n<li><strong>Real development experience:</strong> Check live websites, custom features, and previous projects.</li>\n<li><strong>Technical knowledge:</strong> Look for experience with performance, SEO, security, and integrations.</li>\n<li><strong>Clear pricing:</strong> Understand what’s included, what costs extra, and how revisions work.</li>\n<li><strong>Communication:</strong> Choose someone who explains technical decisions and keeps you updated.</li>\n<li><strong>Post-launch support:</strong> Make sure you know what happens after your website goes live.</li>\n</ul>\n<p>At BestWebExpert, you can explore our WordPress plugins, live demos, and development portfolio before making your decision.</p>"
+			},
+			{
+				"question": "What’s the difference between a web development company and a web design agency?",
+				"answer": "<p>A web design agency generally focuses on how a website looks and how visitors interact with it. A web development company focuses on building the functionality behind the design, including custom features, integrations, databases, and technical performance.</p>\n<p>Many agencies offer both services, but their technical expertise can vary.</p>\n<p>If you need a straightforward business website, a design-focused team may be enough. For custom WordPress functionality, WooCommerce development, Shopify integrations, or complex website requirements, working with experienced developers becomes more important.</p>\n<p>BestWebExpert combines website design and development, with a specialized focus on WordPress and Shopify. That means we can handle both the visual experience and the code that makes your website work.</p>"
+			},
+			{
+				"question": "Should I hire a website builder expert or a custom web developer?",
+				"answer": "<p>A website builder expert typically works with existing templates, visual editors, and ready-made components to create websites quickly. This can be a practical and affordable option for businesses with straightforward requirements.</p>\n<p>A custom web developer can go further by modifying code, building unique functionality, developing integrations, and improving performance beyond the limitations of standard templates.</p>"
+			},
+			{
+				"question": "How can I tell if a WordPress developer is actually an expert?",
+				"answer": "<p>An experienced WordPress developer should understand more than theme installation and page builders. Look for hands-on knowledge of PHP, WordPress hooks, custom themes, Gutenberg blocks, plugin development, and WooCommerce.</p>\n<p>Ask whether they can troubleshoot plugin conflicts, optimize database queries, build custom functionality, and explain how their solutions remain compatible with WordPress updates.</p>\n<p>One useful way to verify expertise is to explore actual development work rather than relying entirely on screenshots or testimonials.</p>\n<p>BestWebExpert develops WordPress plugins such as ProductReels, ProductBoxes, and MigrateLift. You can explore their features and demonstrations to see examples of our technical work.</p>\n<p>Explore our <a href=\"/best-wordpress-expert/\">WordPress development services</a> to learn more.</p>"
+			},
+			{
+				"question": "Should I hire a Shopify expert or use a ready-made Shopify theme?",
+				"answer": "<p>A ready-made Shopify theme is often sufficient for launching a basic online store. Many themes already include responsive layouts, product galleries, collection filters, and essential shopping features.</p>\n<p>However, a Shopify expert becomes valuable when your store needs custom functionality or improvements beyond the theme’s built-in options.</p>\n<p>For example, a developer can help with:</p>\n<ul>\n<li>Custom Shopify Liquid sections and product templates</li>\n<li>Advanced metafields and dynamic content</li>\n<li>App integrations and custom storefront features</li>\n<li>Mobile usability and performance improvements</li>\n<li>Store redesigns and complex migrations</li>\n</ul>"
+			},
+			{
+				"question": "What should professional web development services include?",
+				"answer": "<p>Professional web development services should cover the complete process of planning, designing, building, testing, and launching a website.</p>\n<p>A typical project may include website architecture, responsive design, frontend and backend development, performance optimization, essential SEO setup, and integration with relevant business tools.</p>\n<p>Before launch, your developer should also test important functions such as contact forms, navigation, checkout flows, and mobile usability. Backup arrangements, security considerations, and analytics setup may also be part of the project.</p>\n<p>At BestWebExpert, we define the project requirements, deliverables, and pricing before development begins so you understand what you’re paying for.</p>"
+			},
+			{
+				"question": "How much does WordPress and Shopify development cost?",
+				"answer": "<p>At BestWebExpert, custom WordPress websites start at <strong>$250</strong>, Shopify store development also starts at <strong>$250</strong>, and WooCommerce stores start at <strong>$400</strong>.</p>\n<p>The final cost depends on the number of pages, design requirements, custom functionality, third-party integrations, and the complexity of your project.</p>\n<p>For example, a five-page business website with a contact form typically requires less development work than an online store with hundreds of products, subscriptions, custom checkout features, and external integrations.</p>\n<p>We provide a written quote before starting your project so you can review the scope and costs.</p>\n<p>Explore our <a href=\"/pricing/\">website development pricing</a> for available packages and details.</p>"
+			},
+			{
+				"question": "How long does it take to build my website?",
+				"answer": "<p>Most standard WordPress websites take approximately <strong>2–4 weeks</strong>, while Shopify stores typically take <strong>3–5 weeks</strong>, depending on the project requirements.</p>\n<p>A simple business website with a few pages can often be completed faster than an online store with custom features, product imports, third-party integrations, and complex design requirements.</p>\n<p>Our development process includes planning, design, development, testing, and launch. We establish a project timeline before starting and provide progress updates throughout the build.</p>\n<p>For urgent projects, you can discuss your deadline with us to determine whether an accelerated launch is possible.</p>"
+			},
+			{
+				"question": "Should I choose WordPress or Shopify for my business?",
+				"answer": "<p>WordPress is usually a strong choice for businesses that need flexible website functionality, content marketing, blogs, appointment bookings, or highly customized pages. With WooCommerce, it can also power fully functional online stores.</p>\n<p>Shopify is designed specifically for ecommerce and offers built-in hosting, store management, payment integrations, and a streamlined selling experience.</p>\n<p>Choose WordPress if your website needs extensive customization, content flexibility, or features beyond ecommerce. Choose Shopify if selling products is your main priority and you prefer a hosted ecommerce platform.</p>\n<p>At BestWebExpert, we work with both, so we can recommend a platform based on your requirements rather than pushing you toward a single solution.</p>"
+			},
+			{
+				"question": "Does BestWebExpert offer SEO services for Google and AI search engines?",
+				"answer": "<p>Yes, BestWebExpert offers SEO services to help your WordPress website or Shopify store improve its visibility in traditional search engines like Google and Bing, as well as AI-powered search experiences like ChatGPT, Google AI Overviews, and Perplexity.</p>\n<p>Our services include technical SEO, website structure optimization, on-page SEO, backlink building, and AI search optimization to help search engines discover, understand, and recommend your business.</p>\n<p>Whether you’re launching a new website or improving an existing one, we can help you build a stronger foundation for organic search visibility.</p>\n<p><strong><a href=\"/contact/\">Contact us</a></strong> to learn more about our SEO services, available packages, and pricing.</p>"
+			},
+			{
+				"question": "Can you guarantee my website will rank on Google?",
+				"answer": "<p>No web developer or SEO agency can honestly guarantee a specific Google ranking. Search rankings depend on multiple factors, including competition, content quality, website authority, relevance, and Google’s ranking systems.</p>\n<p>What we can do is build your website with strong technical SEO and on-page SEO foundations.</p>\n<p>This includes clean code, responsive layouts, logical heading structures, crawlable pages, appropriate metadata, internal linking, and performance optimization.</p>\n<p>We can also help with Google Search Console and analytics setup so you can monitor how your website performs.</p>"
+			},
+			{
+				"question": "Do I own my website after development?",
+				"answer": "<p>Yes. After your project is completed and the agreed payment terms are fulfilled, you retain control of your website, business content, domain, and the accounts used to manage your online presence.</p>\n<p>We can also provide access to relevant website files, administrative accounts, and development deliverables according to your project agreement.</p>\n<p>Some third-party products, including premium themes, plugins, and Shopify apps, may have their own licensing or subscription terms. We’ll clarify these requirements before your project begins.</p>"
+			}
+		]
+	},
+	"cta": {
+		"eyebrow": "Ready when you are",
+		"title": "Need a Website or Online Store?",
+		"highlight": "Let’s Build It.",
+		"text": "WordPress websites, WooCommerce and Shopify stores, custom features and fixes. Tell us what you need and get a clear plan with a fixed price in writing before any work starts.",
+		"button": "Get a free quote",
+		"button_url": "/contact/",
+		"button2": "See pricing",
+		"button2_url": "/pricing/",
+		"note": "Prefer to chat? I’m on live chat 24/7.",
+		"link": "Start a chat",
+		"link_url": "/contact/",
+		"fine": "No pressure. No sales pitch. Just honest advice."
+	}
+}

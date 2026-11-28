@@ -1,0 +1,52 @@
+{
+	"name": "elementor-widget",
+	"version": "0.1.0",
+	"description": "Custom Elementor widgets built with PHP and React.",
+	"private": true,
+	"license": "GPL-2.0-or-later",
+	"engines": {
+		"node": ">=22.22.2"
+	},
+	"scripts": {
+		"start": "wp-scripts start",
+		"build": "wp-scripts build",
+		"new-widget": "node tools/new-widget.mjs",
+		"playground": "node tools/playground.mjs",
+		"lint": "npm run lint:js && npm run lint:css && npm run lint:php",
+		"lint:js": "wp-scripts lint-js src widgets tools tests webpack.config.js",
+		"lint:css": "wp-scripts lint-style \"widgets/**/*.scss\"",
+		"lint:php": "node tools/lint-php.mjs",
+		"format": "wp-scripts format src widgets tools tests webpack.config.js",
+		"test": "npm run test:js && npm run test:tools",
+		"test:js": "wp-scripts test-unit-js",
+		"test:tools": "node --test \"tools/**/*.test.mjs\"",
+		"test:e2e": "node tests/e2e/smoke.mjs",
+		"plugin-zip": "npm run build && wp-scripts plugin-zip --root-folder=elementor-widget"
+	},
+	"files": [
+		"elementor-widget.php",
+		"index.php",
+		"readme.txt",
+		"includes/",
+		"widgets/",
+		"src/",
+		"build/",
+		"languages/",
+		"package.json",
+		"webpack.config.js",
+		"!src/**/*.test.jsx"
+	],
+	"devDependencies": {
+		"@wordpress/scripts": "^37.2.0",
+		"@wp-playground/cli": "^3.1.66",
+		"jsdom": "^31.0.1",
+		"playwright-core": "^1.65.1",
+		"react": "^18.3.1",
+		"react-dom": "^18.3.1",
+		"vite": "^8.3.8",
+		"vitest": "^5.1.2"
+	},
+	"dependencies": {
+		"@wordpress/element": "^6.46.0"
+	}
+}

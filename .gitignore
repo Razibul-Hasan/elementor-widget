@@ -1,0 +1,58 @@
+# Dependencies (restore with `npm install` and `composer install`).
+# Keep package-lock.json and composer.lock committed.
+node_modules/
+/vendor/
+
+# Build output (`npm run build`) and release archives (`npm run plugin-zip`)
+/build/
+*.zip
+
+# Test, lint and tool caches
+/coverage/
+/artifacts/
+.eslintcache
+.stylelintcache
+.phpcs-cache
+.phpunit.result.cache
+.phpunit.cache/
+__pycache__/
+*.py[cod]
+
+# Local overrides of shared config
+.env
+.env.*
+!.env.example
+phpcs.xml
+phpunit.xml
+.wp-env.override.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editors: only the shared VS Code files are committed
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Personal AI assistant settings
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/

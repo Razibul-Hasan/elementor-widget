@@ -1,0 +1,62 @@
+/*
+ * An Elementor container that holds a BWE section: full width, no padding or gap, no wrapping.
+ * The doubled class beats Elementor's defaults (loaded later); padding or gaps set on one
+ * container are weightier still, so they win.
+ */
+.e-con.e-con:where(:has(> .elementor-widget:is([class*="elementor-widget-bweew-home-"], [class*="elementor-widget-bweew-section-"]), > .e-con-inner > .elementor-widget:is([class*="elementor-widget-bweew-home-"], [class*="elementor-widget-bweew-section-"]))) {
+	--padding-top: 0px;
+	--padding-right: 0px;
+	--padding-bottom: 0px;
+	--padding-left: 0px;
+	--row-gap: 0px;
+	--column-gap: 0px;
+	--content-width: 100%;
+	--flex-wrap: nowrap;
+	--flex-wrap-mobile: nowrap;
+}
+
+/* A single BWE Product Card fills the column it is dropped into, at the same height as its neighbours. */
+.bwex-card-single .bwex-cards.bwex-cards--single {
+	display: grid !important;
+	grid-template-columns: minmax(0, 1fr) !important;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+/* Cards in a row share the tallest card's height: each wrapper is a one cell grid, which
+   stretches in height and never grows wider than its column. */
+.e-con .elementor-element.elementor-widget.elementor-widget-bweew-section-product-card {
+	flex: 1 0 auto;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	width: 100%;
+	min-width: 0;
+}
+
+.elementor-widget-bweew-section-product-card div:has(article.bwex-card) {
+	display: grid !important;
+	grid-template-columns: minmax(0, 1fr) !important;
+	min-width: 0;
+}
+
+.elementor-widget-bweew-section-product-card article.bwex-card {
+	min-width: 0;
+}
+
+/*
+ * Elementor clears every figure margin inside a widget. These are the site's own spacing
+ * rules, given back to tables and pictures that follow other content.
+ */
+body.bwe-h2x-page .elementor .elementor-widget[data-widget_type^="bweew-"] .bwex :is(.bwex-prose__body, .bwex-chapter__body) > * + figure {
+	margin-top: 1.1em;
+}
+
+body.bwe-h2x-page .elementor .elementor-widget[data-widget_type^="bweew-"] .bwex .bwex-split__copy > * + figure {
+	margin-top: 20px;
+}
+
+body.bwe-h2x-page .elementor .elementor-widget[data-widget_type^="bweew-"] .bwex .bwex-subcard > * + figure {
+	margin-top: 8px;
+}

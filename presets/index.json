@@ -1,0 +1,1978 @@
+{
+    "512-1": {
+        "page": "Shop the look",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "512-2": {
+        "page": "Shop the look",
+        "block": "core/group",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "512-3": {
+        "page": "Shop the look",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "512-4": {
+        "page": "Shop the look",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "512-5": {
+        "page": "Shop the look",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "512-6": {
+        "page": "Shop the look",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "512-7": {
+        "page": "Shop the look",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "512-8": {
+        "page": "Shop the look",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "512-9": {
+        "page": "Shop the look",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "512-10": {
+        "page": "Shop the look",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "513-1": {
+        "page": "Lookbook",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "513-2": {
+        "page": "Lookbook",
+        "block": "core/group",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "513-3": {
+        "page": "Lookbook",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "513-4": {
+        "page": "Lookbook",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "513-5": {
+        "page": "Lookbook",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "513-6": {
+        "page": "Lookbook",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "513-7": {
+        "page": "Lookbook",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "513-8": {
+        "page": "Lookbook",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "514-1": {
+        "page": "Reel layouts",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "514-2": {
+        "page": "Reel layouts",
+        "block": "core/group",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "514-3": {
+        "page": "Reel layouts",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "514-4": {
+        "page": "Reel layouts",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "514-5": {
+        "page": "Reel layouts",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "514-6": {
+        "page": "Reel layouts",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "514-7": {
+        "page": "Reel layouts",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "514-8": {
+        "page": "Reel layouts",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "514-9": {
+        "page": "Reel layouts",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "514-10": {
+        "page": "Reel layouts",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "514-11": {
+        "page": "Reel layouts",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "521-1": {
+        "page": "Contact",
+        "block": "bwe/hero",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "521-2": {
+        "page": "Contact",
+        "block": "bwe/contact-form",
+        "wraps": [
+            "alignfull bwe-wfu bwe-ctx",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "521-3": {
+        "page": "Contact",
+        "block": "bwe/services",
+        "wraps": [
+            "alignfull bwe-wfu bwe-ctx",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "521-4": {
+        "page": "Contact",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull bwe-wfu bwe-ctx",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "521-5": {
+        "page": "Contact",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull bwe-wfu bwe-ctx",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "521-6": {
+        "page": "Contact",
+        "block": "bwe/about",
+        "wraps": [
+            "alignfull bwe-wfu bwe-ctx",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "521-7": {
+        "page": "Contact",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull bwe-wfu bwe-ctx",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "521-8": {
+        "page": "Contact",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull bwe-wfu bwe-ctx",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "544-1": {
+        "page": "ProductReels",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "544-2": {
+        "page": "ProductReels",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "544-3": {
+        "page": "ProductReels",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "544-4": {
+        "page": "ProductReels",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "544-5": {
+        "page": "ProductReels",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "544-6": {
+        "page": "ProductReels",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "544-7": {
+        "page": "ProductReels",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "544-8": {
+        "page": "ProductReels",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "544-9": {
+        "page": "ProductReels",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "544-10": {
+        "page": "ProductReels",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "544-11": {
+        "page": "ProductReels",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "544-12": {
+        "page": "ProductReels",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "547-1": {
+        "page": "WordPress and Shopify Services",
+        "block": "bwe/hero",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "547-2": {
+        "page": "WordPress and Shopify Services",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull bwe-sec",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "547-3": {
+        "page": "WordPress and Shopify Services",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull bwe-sec",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "547-4": {
+        "page": "WordPress and Shopify Services",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull bwe-sec",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "547-5": {
+        "page": "WordPress and Shopify Services",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull bwe-sec",
+            "bwe-home bwex"
+        ],
+        "hero_wrapped": false
+    },
+    "754-1": {
+        "page": "ProductBoxes",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "754-2": {
+        "page": "ProductBoxes",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "754-3": {
+        "page": "ProductBoxes",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "754-4": {
+        "page": "ProductBoxes",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "754-5": {
+        "page": "ProductBoxes",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "754-6": {
+        "page": "ProductBoxes",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "754-7": {
+        "page": "ProductBoxes",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "754-8": {
+        "page": "ProductBoxes",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "754-9": {
+        "page": "ProductBoxes",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "754-10": {
+        "page": "ProductBoxes",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "754-11": {
+        "page": "ProductBoxes",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "761-1": {
+        "page": "Capsule Wardrobe Box",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "761-2": {
+        "page": "Capsule Wardrobe Box",
+        "block": "core/group",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "761-3": {
+        "page": "Capsule Wardrobe Box",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "761-4": {
+        "page": "Capsule Wardrobe Box",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "761-5": {
+        "page": "Capsule Wardrobe Box",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "761-6": {
+        "page": "Capsule Wardrobe Box",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "761-7": {
+        "page": "Capsule Wardrobe Box",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "762-1": {
+        "page": "Gift Box Builder",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "762-2": {
+        "page": "Gift Box Builder",
+        "block": "core/group",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "762-3": {
+        "page": "Gift Box Builder",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "762-4": {
+        "page": "Gift Box Builder",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "762-5": {
+        "page": "Gift Box Builder",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "762-6": {
+        "page": "Gift Box Builder",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "762-7": {
+        "page": "Gift Box Builder",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "763-1": {
+        "page": "Any 3 Shirts for $120",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "763-2": {
+        "page": "Any 3 Shirts for $120",
+        "block": "core/group",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "763-3": {
+        "page": "Any 3 Shirts for $120",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "763-4": {
+        "page": "Any 3 Shirts for $120",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "763-5": {
+        "page": "Any 3 Shirts for $120",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "763-6": {
+        "page": "Any 3 Shirts for $120",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "763-7": {
+        "page": "Any 3 Shirts for $120",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "822-1": {
+        "page": "Best WordPress Expert",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "822-2": {
+        "page": "Best WordPress Expert",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "822-3": {
+        "page": "Best WordPress Expert",
+        "block": "bwe/price-section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-prx",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "822-4": {
+        "page": "Best WordPress Expert",
+        "block": "bwe/testimonials",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "822-5": {
+        "page": "Best WordPress Expert",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "822-6": {
+        "page": "Best WordPress Expert",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "822-7": {
+        "page": "Best WordPress Expert",
+        "block": "bwe/guide",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "822-8": {
+        "page": "Best WordPress Expert",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "822-9": {
+        "page": "Best WordPress Expert",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "826-1": {
+        "page": "Best Shopify Expert",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "826-2": {
+        "page": "Best Shopify Expert",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "826-3": {
+        "page": "Best Shopify Expert",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "826-4": {
+        "page": "Best Shopify Expert",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "826-5": {
+        "page": "Best Shopify Expert",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "830-1": {
+        "page": "WordPress Speed Optimization Service",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "830-2": {
+        "page": "WordPress Speed Optimization Service",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "830-3": {
+        "page": "WordPress Speed Optimization Service",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "830-4": {
+        "page": "WordPress Speed Optimization Service",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "830-5": {
+        "page": "WordPress Speed Optimization Service",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "830-6": {
+        "page": "WordPress Speed Optimization Service",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "831-1": {
+        "page": "WordPress Malware Removal Service",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "831-2": {
+        "page": "WordPress Malware Removal Service",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "831-3": {
+        "page": "WordPress Malware Removal Service",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "831-4": {
+        "page": "WordPress Malware Removal Service",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "831-5": {
+        "page": "WordPress Malware Removal Service",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "831-6": {
+        "page": "WordPress Malware Removal Service",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "832-1": {
+        "page": "WordPress Migration Service",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "832-2": {
+        "page": "WordPress Migration Service",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "832-3": {
+        "page": "WordPress Migration Service",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "832-4": {
+        "page": "WordPress Migration Service",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "832-5": {
+        "page": "WordPress Migration Service",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "832-6": {
+        "page": "WordPress Migration Service",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "833-1": {
+        "page": "WordPress Maintenance Plans",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "833-2": {
+        "page": "WordPress Maintenance Plans",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "833-3": {
+        "page": "WordPress Maintenance Plans",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "833-4": {
+        "page": "WordPress Maintenance Plans",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "833-5": {
+        "page": "WordPress Maintenance Plans",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "833-6": {
+        "page": "WordPress Maintenance Plans",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "834-1": {
+        "page": "WooCommerce Development Services",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "834-2": {
+        "page": "WooCommerce Development Services",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "834-3": {
+        "page": "WooCommerce Development Services",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "834-4": {
+        "page": "WooCommerce Development Services",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "834-5": {
+        "page": "WooCommerce Development Services",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "834-6": {
+        "page": "WooCommerce Development Services",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "835-1": {
+        "page": "Shopify Store Setup Service",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "835-2": {
+        "page": "Shopify Store Setup Service",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "835-3": {
+        "page": "Shopify Store Setup Service",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "835-4": {
+        "page": "Shopify Store Setup Service",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "835-5": {
+        "page": "Shopify Store Setup Service",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "835-6": {
+        "page": "Shopify Store Setup Service",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "836-1": {
+        "page": "Shopify Theme Customization Service",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "836-2": {
+        "page": "Shopify Theme Customization Service",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "836-3": {
+        "page": "Shopify Theme Customization Service",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "836-4": {
+        "page": "Shopify Theme Customization Service",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "836-5": {
+        "page": "Shopify Theme Customization Service",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "836-6": {
+        "page": "Shopify Theme Customization Service",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "837-1": {
+        "page": "Shopify Speed Optimization Service",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "837-2": {
+        "page": "Shopify Speed Optimization Service",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "837-3": {
+        "page": "Shopify Speed Optimization Service",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "837-4": {
+        "page": "Shopify Speed Optimization Service",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "837-5": {
+        "page": "Shopify Speed Optimization Service",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "837-6": {
+        "page": "Shopify Speed Optimization Service",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "838-1": {
+        "page": "Migrate to Shopify",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "838-2": {
+        "page": "Migrate to Shopify",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "838-3": {
+        "page": "Migrate to Shopify",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "838-4": {
+        "page": "Migrate to Shopify",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "838-5": {
+        "page": "Migrate to Shopify",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "838-6": {
+        "page": "Migrate to Shopify",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "839-1": {
+        "page": "Pricing",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-prx",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "839-2": {
+        "page": "Pricing",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-prx",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "839-3": {
+        "page": "Pricing",
+        "block": "bwe/price-section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-prx",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "839-4": {
+        "page": "Pricing",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-prx",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "839-5": {
+        "page": "Pricing",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-prx",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "839-6": {
+        "page": "Pricing",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-prx",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "839-7": {
+        "page": "Pricing",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-prx",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "840-1": {
+        "page": "About",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "840-2": {
+        "page": "About",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "840-3": {
+        "page": "About",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "840-4": {
+        "page": "About",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "840-5": {
+        "page": "About",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "841-1": {
+        "page": "Portfolio",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "841-2": {
+        "page": "Portfolio",
+        "block": "bwe/work",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "841-3": {
+        "page": "Portfolio",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "841-4": {
+        "page": "Portfolio",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "841-5": {
+        "page": "Portfolio",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "841-6": {
+        "page": "Portfolio",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "841-7": {
+        "page": "Portfolio",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "842-1": {
+        "page": "Privacy Policy",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "842-2": {
+        "page": "Privacy Policy",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "843-1": {
+        "page": "Terms of Service",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "843-2": {
+        "page": "Terms of Service",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "844-1": {
+        "page": "Refund Policy",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "844-2": {
+        "page": "Refund Policy",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-1": {
+        "page": "MigrateLift",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "941-2": {
+        "page": "MigrateLift",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-3": {
+        "page": "MigrateLift",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-4": {
+        "page": "MigrateLift",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-5": {
+        "page": "MigrateLift",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-6": {
+        "page": "MigrateLift",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-7": {
+        "page": "MigrateLift",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-8": {
+        "page": "MigrateLift",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-9": {
+        "page": "MigrateLift",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-10": {
+        "page": "MigrateLift",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-11": {
+        "page": "MigrateLift",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-12": {
+        "page": "MigrateLift",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "941-13": {
+        "page": "MigrateLift",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "1115-1": {
+        "page": "Write for Us",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-wfu",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "1115-2": {
+        "page": "Write for Us",
+        "block": "core/group",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-wfu",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "1115-3": {
+        "page": "Write for Us",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-wfu",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "1115-4": {
+        "page": "Write for Us",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-wfu",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "1115-5": {
+        "page": "Write for Us",
+        "block": "bwe/section",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-wfu",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "1115-6": {
+        "page": "Write for Us",
+        "block": "bwe/contact-form",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-wfu",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "1115-7": {
+        "page": "Write for Us",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-wfu",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "1115-8": {
+        "page": "Write for Us",
+        "block": "core/group",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-wfu",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "2324-1": {
+        "page": "WordPress Plugin Development Service",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "2324-2": {
+        "page": "WordPress Plugin Development Service",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "2324-3": {
+        "page": "WordPress Plugin Development Service",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "2324-4": {
+        "page": "WordPress Plugin Development Service",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "2324-5": {
+        "page": "WordPress Plugin Development Service",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "2324-6": {
+        "page": "WordPress Plugin Development Service",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "2326-1": {
+        "page": "Shopify App Development Service",
+        "block": "bwe/hero",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-page-hero bwe-rd",
+            "bwe-home bwex bwex-hero-scope"
+        ],
+        "hero_wrapped": true
+    },
+    "2326-2": {
+        "page": "Shopify App Development Service",
+        "block": "bwe/why-us",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "2326-3": {
+        "page": "Shopify App Development Service",
+        "block": "bwe/pricing",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "2326-4": {
+        "page": "Shopify App Development Service",
+        "block": "bwe/process",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "2326-5": {
+        "page": "Shopify App Development Service",
+        "block": "bwe/faq",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "2326-6": {
+        "page": "Shopify App Development Service",
+        "block": "bwe/cta",
+        "wraps": [
+            "alignfull elementor elementor-517 bwe-h2x bwe-sec bwe-cta-shared",
+            "elementor-element elementor-element-1001dd3 e-con-full bwe-home bwex e-flex e-con e-parent"
+        ],
+        "hero_wrapped": false
+    },
+    "1104-1": {
+        "page": "Home",
+        "block": "bwe/hero",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-2": {
+        "page": "Home",
+        "block": "core/group",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-3": {
+        "page": "Home",
+        "block": "bwe/section",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-4": {
+        "page": "Home",
+        "block": "bwe/why-us",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-5": {
+        "page": "Home",
+        "block": "bwe/testimonials",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-6": {
+        "page": "Home",
+        "block": "bwe/pricing",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-7": {
+        "page": "Home",
+        "block": "bwe/section",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-8": {
+        "page": "Home",
+        "block": "bwe/process",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-9": {
+        "page": "Home",
+        "block": "bwe/products",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-10": {
+        "page": "Home",
+        "block": "bwe/section",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-11": {
+        "page": "Home",
+        "block": "bwe/faq",
+        "wraps": [],
+        "hero_wrapped": false
+    },
+    "1104-12": {
+        "page": "Home",
+        "block": "bwe/cta",
+        "wraps": [],
+        "hero_wrapped": false
+    }
+}

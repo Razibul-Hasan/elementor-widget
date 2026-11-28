@@ -1,0 +1,85 @@
+<!-- wp:bwe/faq {"title":"WordPress Migration Questions? \u003cem\u003eAnswered.\u003c/em\u003e","intro":"Still stuck? The docs cover every setting, and the support forum is open to everyone.","headElementId":"","askText":"Read the docs →","askUrl":"https://bestwebexpert.gitbook.io/migrate-lift","askNewTab":true,"listId":"bwex-faq-c14ff2d","metadata":{"name":"FAQ"}} -->
+<!-- wp:bwe/faq-item {"question":"Is MigrateLift really free?","metadata":{"name":"Question: Is MigrateLift really free?"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: Yes. Migration, backup, restore, direct…"}} -->
+<p>Yes. Migration, backup, restore, direct transfers and scheduled backups are all included. There is no paid version, no site size limit to unlock and no account to create.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"02","question":"Can I migrate a WordPress website to a new host or domain?","metadata":{"name":"Question: Can I migrate a WordPress website"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: Yes. Use an exported archive or"}} -->
+<p>Yes. Use an exported archive or a direct site-to-site transfer. MigrateLift replaces the site URL and file paths on the destination, including values stored in PHP-serialized data.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"03","question":"What is included in a WordPress backup?","metadata":{"name":"Question: What is included in a WordPress"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: The WordPress database and the wp-conten…"}} -->
+<p>The WordPress database and the wp-content folder: themes, plugins and uploads. Cache files, logs and older backup archives are left out by default, and WordPress core files are not part of the export.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"04","question":"How do I restore a WordPress backup?","metadata":{"name":"Question: How do I restore a WordPress"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: Open Tools → MigrateLift, choose Import,"}} -->
+<p>Open Tools → MigrateLift → Import &amp; Restore, upload a .tgz or .zip archive (or pick one from your Backup Library) and start the Restore Wizard. Review the preflight checks, choose how files and tables are replaced and confirm. A recovery checkpoint is saved first, but keep a separate copy of anything you can’t lose.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"05","question":"How does a direct site-to-site migration work?","metadata":{"name":"Question: How does a direct site-to-site migration"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: Pair the source and destination sites"}} -->
+<p>On the new site, open Migrate Site → Receive Site and click Generate New Pairing Key. Paste it into Send Site on the old site within 15 minutes, since each key works once. MigrateLift sends the archive straight across over HTTPS, so both sites need a valid HTTPS address. Keep the migration screen open while it runs. The destination isn’t changed until you confirm the restore.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"06","question":"Can I schedule automatic WordPress backups?","metadata":{"name":"Question: Can I schedule automatic WordPress backu…"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: Yes. Turn on the daily schedule"}} -->
+<p>Yes. On the Schedule tab, turn on Enable Automated Backups, choose Every Day or Once a Week and a time, and keep 1 to 60 copies (7 by default). Backups run on WP-Cron, so on a quiet site set up a real server cron job to keep them on time.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"07","question":"Can I upload a large backup archive?","extra":true,"metadata":{"name":"Question: Can I upload a large backup"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: Yes. Archives upload in chunks and"}} -->
+<p>Yes. Archives upload in chunks and resume if the upload is interrupted. How big and how fast still depends on your hosting’s disk space and resources.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"08","question":"Does MigrateLift work with WordPress multisite?","extra":true,"metadata":{"name":"Question: Does MigrateLift work with WordPress mul…"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: Not yet. MigrateLift supports single Wor…"}} -->
+<p>Not yet. MigrateLift supports single WordPress sites. Multisite networks are not supported at the moment.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"09","question":"What happens if I deactivate or delete the plugin?","extra":true,"metadata":{"name":"Question: What happens if I deactivate or"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: Deactivating keeps your backups and sett…"}} -->
+<p>Deactivating keeps your backups and settings. Deleting the plugin removes its data, including stored backup archives, so download any backups you need first.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"10","question":"Which archive formats does MigrateLift use?","extra":true,"metadata":{"name":"Question: Which archive formats does MigrateLift use?"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: TAR.GZ (.tgz), the recommended streaming format,"}} -->
+<p>TAR.GZ (.tgz), the recommended streaming format, and ZIP (.zip), the most portable one. Pick the format and a compression mode (Balanced, Fastest or Smallest practical) in Settings.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"11","question":"What are the requirements?","extra":true,"metadata":{"name":"Question: What are the requirements?"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: WordPress 6.6 or newer and PHP"}} -->
+<p>WordPress 6.6 or newer and PHP 7.4 or newer, on a single WordPress site. A direct site-to-site migration also needs a valid HTTPS address on both sites.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"12","question":"Why can’t the migration reach the new site?","extra":true,"metadata":{"name":"Question: Why can’t the migration reach the"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: Check that both sites use HTTPS,"}} -->
+<p>Check that both sites use HTTPS, that MigrateLift is active on both and that the pairing key is fresh: each key works once and expires after 15 minutes.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"13","question":"What if a restore says it is blocked?","extra":true,"metadata":{"name":"Question: What if a restore says it"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: The preflight step lists what to"}} -->
+<p>The preflight step lists what to fix, such as low disk space or an unsupported PHP version. Fix the blockers and run the Restore Wizard again. Warnings don’t stop the restore.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+
+<!-- wp:bwe/faq-item {"n":"14","question":"Can you migrate my site for me?","extra":true,"metadata":{"name":"Question: Can you migrate my site for"}} -->
+<!-- wp:paragraph {"metadata":{"name":"Text: Yes. If you’d rather not touch"}} -->
+<p>Yes. If you’d rather not touch it, our <a href="{{home}}/wordpress-migration/">WordPress migration service</a> moves your site to the new host or domain and checks every page afterwards. <a href="{{home}}/contact/">Tell us about your site</a>.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:bwe/faq-item -->
+<!-- /wp:bwe/faq -->
